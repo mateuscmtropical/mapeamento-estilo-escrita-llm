@@ -1,0 +1,21 @@
+{
+  "arquivo": "acm-001",
+  "rotulo_q1_principal": "prompting",
+  "foco_em_estilo": "parte",
+  "q1_nota": 2,
+  "q1_evidencia": "We use the same LLM used for document generation to synthesize a user's writing style based on their personal context.",
+  "q1_pagina": 4,
+  "q2_nota": 2,
+  "q2_evidencia": "For simplicity and efficiency, we use the earliest documents in the user's personal history that are never used as current documents to synthesize a user's writing style regardless of the immediate context.",
+  "q2_pagina": 4,
+  "q3_nota": 2,
+  "q3_evidencia": "We use the PaLM 2 model [1], a new state-of-the-art LLM, as our document generator.",
+  "q3_pagina": 6,
+  "q4_nota": 1,
+  "q4_evidencia": "Following [12, 14, 24], we use a variety of metrics that are widely adopted in personalized generation tasks: Bleu [21], Rouge-1, Rouge-2, and Rouge-L [16]",
+  "q4_pagina": 6,
+  "nota_total": 7,
+  "ultima_pagina_lida": 12,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "A Tabela 1, na página 6, saiu embaralhada no texto extraído, e as colunas foram lidas pela ordem dos valores. Na Q2, a nota 2 segue a escala ao pé da letra, mas o número de textos usados só para o estilo não aparece. O PaLM 2 aparece sem variante ou tamanho, só com a versão 2."
+}

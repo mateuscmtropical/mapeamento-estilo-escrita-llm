@@ -1,0 +1,29 @@
+\chapter{Fundamentação Teórica}
+\label{cap:conceitos}
+
+Este capítulo reúne os conceitos básicos que fundamentam o problema investigado e o método adotado no mapeamento.
+
+\section{Estilo de escrita e reprodução autoral}
+
+O estilo de escrita diz respeito à forma como uma pessoa expressa suas ideias, independentemente do assunto tratado. Ele envolve escolhas recorrentes como extensão das frases, frequência de palavras funcionais (preposições, conjunções e pronomes), uso de pontuação, grau de formalidade, vocabulário característico e ritmo narrativo. Na linguística computacional, a área que quantifica esses traços é a estilometria, tradicionalmente aplicada à atribuição e à verificação de autoria \citep{stamatatos2009}.
+
+Neste estudo, o foco está na reprodução do estilo de escrita de uma pessoa ou grupo específico. Isso delimita o escopo em relação a duas frentes próximas: a análise pura de autoria, que apenas identifica quem escreveu sem gerar texto novo, e a personalização genérica baseada apenas em preferências ou histórico de cliques, sem imitar o modo de escrever do indivíduo. Também ficam fora do foco central estilos puramente genéricos, como apenas tornar um texto mais formal, sem vínculo com um autor concreto. Um dos estudos da síntese foge em parte a essa delimitação. \citet{xia2025} transferem texto entre 4 estilos, dos quais 3 são gêneros (histórias cotidianas, contos de fadas e poesia) e só 1 corresponde a um autor individual (peças de Shakespeare). O estudo foi considerado elegível e entrou na síntese pela ordem do ranking da Etapa 3 (Seção~\ref{sec:etapa3}). Essa diferença é indicada nos resultados.
+
+\section{Abordagens com modelos de linguagem}
+
+Duas famílias básicas de técnicas aparecem nos estudos de reprodução de estilo:
+
+\begin{itemize}
+    \item \textbf{Engenharia de \textit{prompt} (\textit{prompting}):} o modelo mantém os pesos congelados e recebe instruções em texto. No modo \textit{zero-shot}, fornece-se apenas o nome ou uma descrição do estilo do autor. Nos modos \textit{one-shot} e \textit{few-shot}, incluem-se um ou mais textos reais do autor como exemplos na entrada \citep{brown2020}. Uma variação comum é a continuação (\textit{completion}), na qual o modelo recebe a parte inicial de um texto e continua mantendo o mesmo estilo.
+    \item \textbf{Ajuste fino (\textit{fine-tuning}):} os pesos do modelo são atualizados com textos do autor ou de múltiplos autores rotulados. No ajuste fino completo (\textit{Full Fine-Tuning}, FFT), todos os parâmetros são alterados. Em métodos eficientes, como o \textit{Low-Rank Adaptation} (LoRA) \citep{hu2022}, os pesos originais permanecem congelados e apenas matrizes pequenas de adaptação são treinadas. O ajuste fino por instruções (\textit{instruction fine-tuning}) \citep{ouyang2022} pode ainda incorporar cadeia de raciocínio (\textit{Chain-of-Thought}, CoT) \citep{wei2022} para que o modelo analise citações do autor antes de responder.
+\end{itemize}
+
+Os estudos analisados neste mapeamento recebem ainda outros 3 rótulos (Capítulo~\ref{cap:resultados}). Na transferência de estilo, um modelo treinado reescreve um texto de entrada em um estilo-alvo. No agente, um segundo modelo tenta identificar o autor do texto gerado, e o texto é refeito quando o autor previsto não é o desejado. No treino de geradores por autor, cada gerador é treinado com os textos de um autor. Os 3 envolvem treino de modelos, e os rótulos se sobrepõem.
+
+Quanto ao porte, distingue-se aqui entre modelos de grande porte (acima de 8 bilhões de parâmetros ou proprietários sem tamanho divulgado) e modelos compactos (\textit{Small Language Models}, SLMs, até 8 bilhões de parâmetros), viáveis para execução local.
+
+\section{Avaliação da fidelidade estilística e mapeamento sistemático}
+
+Medir fidelidade ao estilo é difícil porque não existe uma única resposta correta para expressar uma ideia. A literatura combina quatro estratégias: (1) métricas automáticas de sobreposição de palavras, como BLEU \citep{papineni2002}, ROUGE \citep{lin2004} e METEOR \citep{banerjee2005}, que medem coincidência lexical, mas podem ser enganadas por cópias literais, (2) métricas estilométricas de superfície, como LIWC \citep{tausczik2010}, distância qui-quadrado de Kilgarriff \citep{kilgarriff2001} e \textit{Language Style Matching} (LSM) \citep{niederhoffer2002}, (3) classificadores de autoria ou modelos de linguagem atuando como juízes (\textit{LLM-as-a-Judge}) e (4) avaliação humana por escalas, testes cegos ou inspeção qualitativa. Em paralelo, a perplexidade mede quão previsível é cada palavra da sequência para um modelo auxiliar (como GPT-2): valores baixos indicam escrita muito previsível, característica comum de texto gerado por modelos \citep{gehrmann2019}, enquanto valores maiores refletem maior variabilidade, mais próxima da escrita humana.
+
+Para organizar essa literatura de modo auditável, adotou-se o mapeamento sistemático \citep{petersen2008, kitchenham2004}, que prioriza estruturar abordagens, volumes de dados, modelos e formas de avaliação sob protocolo explícito. Quando ferramentas de IA apoiam triagem e extração, recomenda-se declarar modelos, \textit{prompts}, validações e limites dessa automação \citep{felizardo2024}.

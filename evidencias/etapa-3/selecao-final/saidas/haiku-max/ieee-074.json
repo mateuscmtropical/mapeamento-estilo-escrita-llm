@@ -1,0 +1,21 @@
+{
+  "arquivo": "ieee-074",
+  "rotulo_q1_principal": "ajuste fino",
+  "foco_em_estilo": "parte",
+  "q1_nota": 2,
+  "q1_evidencia": "Phi-2 was fine-tuned using Low-Rank Adaptation (LoRA) on a specially curated dataset that combines BAPEMO and PoetryFoundation collections, all enhanced with metadata about emotion, structure, and author style.",
+  "q1_pagina": 1,
+  "q2_nota": 1,
+  "q2_evidencia": "The model was trained to predict the full poem as the target.",
+  "q2_pagina": 3,
+  "q3_nota": 2,
+  "q3_evidencia": "Phi-2 is a compact language model with a 2.7 billion parameters",
+  "q3_pagina": 2,
+  "q4_nota": 1,
+  "q4_evidencia": "However, the application of LoRA-based fine tuning yielded evidence of improved coherence, emotional alignment, and style consistency according to BLEU, ROUGE-L, BERTScore, Perplexity and Distinct-n metrics.",
+  "q4_pagina": 5,
+  "nota_total": 6,
+  "ultima_pagina_lida": 6,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "Não há número de poemas nem de autores no texto. A figura 1 não entra no texto extraído e pode trazer contagens. A página 3 está com a ordem do texto embaralhada."
+}

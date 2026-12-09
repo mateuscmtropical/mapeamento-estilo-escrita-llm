@@ -1,0 +1,21 @@
+{
+  "arquivo": "ieee-003",
+  "rotulo_q1_principal": "prompting",
+  "foco_em_estilo": "parte",
+  "q1_nota": 2,
+  "q1_evidencia": "a genetic algorithm that evolves optimal style descriptor sets by iteratively generating, crossing over, and mutating keyword combinations extracted from user profiles and their associated tags",
+  "q1_pagina": 2,
+  "q2_nota": 1,
+  "q2_evidencia": "computing cosine similarity to identify the top-k most relevant profiles for fewshot prompting",
+  "q2_pagina": 2,
+  "q3_nota": 1,
+  "q3_evidencia": "LLMs, such as DeepSeek-V3, are frozen and accessible only via APIs.",
+  "q3_pagina": 2,
+  "q4_nota": 1,
+  "q4_evidencia": "we use Rouge-1/Rouge-L [33] as evaluation metrics",
+  "q4_pagina": 6,
+  "nota_total": 5,
+  "ultima_pagina_lida": 8,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "O artigo não diz qual modelo gerou os experimentos, e DeepSeek-V3 aparece só como exemplo. Também não informa quantas pessoas há nos dados. A seção VI diz 83,6% de redução de custo em Email Subject, mas a Tabela IV mostra 85,3%."
+}

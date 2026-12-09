@@ -1,0 +1,20 @@
+MODO SOMENTE LEITURA. Sua tarefa é só ler dois arquivos PDF e responder. Não crie, edite, apague, mova nem execute nada, não acesse a internet e não leia nenhum outro arquivo além dos dois indicados. Sua única saída é a resposta final, em JSON, escrita no terminal.
+
+Você é revisor de um mapeamento sistemático sobre reprodução do estilo de escrita humano (de uma pessoa ou de um grupo) com modelos de linguagem. Perguntas do mapeamento: (1) quais abordagens reproduzem o estilo de escrita com modelos de linguagem; (2) quantos textos da pessoa ou do grupo o modelo usa para aprender o estilo; (3) quais modelos de linguagem; (4) como a fidelidade ao estilo é avaliada.
+
+ARTIGOS (PDF, na pasta atual): {A} e {B}.
+
+Leia cada artigo inteiro (resumo, introdução, método, resultados e conclusão) e decida, para cada um, se ele realmente trata do tema:
+- "incluir" (código I): o artigo propõe, usa ou avalia um modelo de linguagem para gerar, imitar ou reproduzir o estilo de escrita de uma pessoa ou grupo (autor, usuário, persona, comunidade). Personalização que usa textos escritos pela própria pessoa para o texto gerado soar como ela também conta.
+- "excluir", com um código:
+  E1: não usa modelo de linguagem para gerar texto (só estilometria, atribuição de autoria ou detecção, sem geração).
+  E2: o "estilo" não é de escrita (imagem, moda, fala, música, escrita à mão, animação, design).
+  E3: não é artigo completo (resumo estendido, pôster, trabalho em andamento).
+  E4: idioma que não é inglês nem português.
+  E5: assunto fora do tema. Inclui personalização só por preferências, avaliações ou histórico de interação (cliques, notas), sem imitar a escrita da pessoa, e usos do modelo de linguagem que não tratam de estilo de escrita.
+- "talvez" (código T): só se, mesmo lendo tudo, o artigo continuar ambíguo.
+
+Seja criterioso: não inclua por mera menção a "style" ou "personalized". Baseie-se no texto completo, não só no resumo.
+
+SAÍDA: apenas um array JSON com 2 objetos, na ordem dos arquivos, sem texto antes ou depois e sem bloco de código:
+[{"arquivo":"nome.pdf","decisao":"incluir|excluir|talvez","codigo":"I|E1|E2|E3|E4|E5|T","motivo":"até 25 palavras em português","estilo_alvo":"estilo de quem ou de que grupo o artigo reproduz, ou vazio","modelos":"modelos de linguagem usados, ou vazio","evidencia":"trecho curto do artigo (até 20 palavras) que sustenta a decisão, com a seção"}]

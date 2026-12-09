@@ -1,0 +1,21 @@
+{
+  "arquivo": "acm-027",
+  "rotulo_q1_principal": "agente",
+  "foco_em_estilo": "central",
+  "q1_nota": 2,
+  "q1_evidencia": "Initially, the input text is processed through a fine-tuned LLM designed for style adaptation, generating a transformed version (TT) that reflects the targeted author's style.",
+  "q1_pagina": 10,
+  "q2_nota": 2,
+  "q2_evidencia": "for each author, samples from two books were allocated to the test set, while one book was designated for validation. The remaining seven books per author were utilized for the training set.",
+  "q2_pagina": 7,
+  "q3_nota": 2,
+  "q3_evidencia": "Specifically, we used AceGPT-v2-8B-Chat with our experiment work.",
+  "q3_pagina": 11,
+  "q4_nota": 1,
+  "q4_evidencia": "This score is a widely used metric for evaluating content retention by comparing a generated sentence with human-provided reference sentences",
+  "q4_pagina": 12,
+  "nota_total": 7,
+  "ultima_pagina_lida": 22,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "A Q4 ficou em 1 porque a fidelidade é medida só por BLEU, CHRF, BERTScore e COMET. A Tabela 3 traz a acurácia do classificador de autoria, mas o texto não diz quantas amostras foram usadas nem sobre quais textos ela foi medida. O rótulo principal ficou em agente porque o artigo se apresenta assim, mas nas tabelas 4 a 7 o ganho grande vem do ajuste fino com LoRA."
+}

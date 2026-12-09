@@ -1,0 +1,21 @@
+{
+  "arquivo": "ieee-041",
+  "rotulo_q1_principal": "ajuste fino",
+  "foco_em_estilo": "central",
+  "q1_nota": 2,
+  "q1_evidencia": "This paper utilizes DAE loss for fine-tuning T5PEGASUS. The DAE loss is defined as follows: for sentences in the target corpus, a noise generation algorithm",
+  "q1_pagina": 2,
+  "q2_nota": 1,
+  "q2_evidencia": "This paper selects the collections of four authors, namely Tang Jia San Shao(TJSS), Qiong Yao(QY), Mo Yan(MY), and Jin Yong(JY), for the training set",
+  "q2_pagina": 4,
+  "q3_nota": 2,
+  "q3_evidencia": "Value 768 12 12 2048 0.1",
+  "q3_pagina": 4,
+  "q4_nota": 2,
+  "q4_evidencia": "To construct the test set, this paper selects 3000 comment texts from the ASAP dataset and 3000 modern Chinese texts from the Classical-Chineseto-Modern-Chinese Translation dataset. These texts are then utilized as the test set for evaluation purposes.",
+  "q4_pagina": 4,
+  "nota_total": 7,
+  "ultima_pagina_lida": 5,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "A Tabela III (p. 4) saiu embaralhada no texto extraído, então os valores foram ligados aos nomes pela ordem. Os 3000 textos de cada conjunto são do teste, não dos autores, e o artigo não diz quantos textos de cada autor entram no treino. O classificador de estilo tem acurácia de 99% em um conjunto local, mas o tamanho desse conjunto não é informado."
+}

@@ -1,0 +1,764 @@
+[
+ {
+  "id": "ieee-001",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo não é artigo completo (resumo/poster/trabalho em andamento)"
+ },
+ {
+  "id": "ieee-002",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "ieee-003",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "ieee-004",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Avalia LLMs imitando estilo de autor humano com prompts"
+ },
+ {
+  "id": "ieee-005",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Ajuste em notícias do campus por consistência de estilo; avaliação não mede estilo"
+ },
+ {
+  "id": "ieee-006",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-007",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-008",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-009",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-010",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-011",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-012",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-013",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-014",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-015",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-016",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-017",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "ieee-018",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "ieee-019",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "ieee-020",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "ieee-021",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-022",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-023",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-024",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "ieee-025",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-026",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-027",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-028",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-029",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-030",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-031",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-032",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-033",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "ieee-034",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-035",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-036",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-037",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-038",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-039",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-040",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-041",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "ieee-042",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-043",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-044",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-045",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-046",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-047",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Estilo/autor mencionado, mas resumo ambíguo quanto à imitação"
+ },
+ {
+  "id": "ieee-048",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-049",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "ieee-050",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-051",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-052",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-053",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-054",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-055",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-056",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-057",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-058",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-059",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-060",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-061",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-062",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-063",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-064",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-065",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-066",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-067",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-068",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-069",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-070",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-071",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-072",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-073",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-074",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Estilo/autor mencionado, mas resumo ambíguo quanto à imitação"
+ },
+ {
+  "id": "ieee-075",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "ieee-076",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "ieee-077",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-078",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-079",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "ieee-080",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-081",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "ieee-082",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-083",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-084",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "ieee-085",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "ieee-086",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-087",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-088",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Estilo/autor mencionado, mas resumo ambíguo quanto à imitação"
+ },
+ {
+  "id": "ieee-089",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "ieee-090",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-001",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "acm-002",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "acm-003",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "acm-004",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-005",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "acm-006",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "acm-007",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-008",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "acm-009",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "acm-010",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "acm-012",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-013",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "acm-014",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-015",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-016",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-017",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-018",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-019",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Sem geração: estilometria, atribuição ou detecção"
+ },
+ {
+  "id": "acm-020",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-021",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "acm-022",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização por histórico/perfil do usuário, sem citar estilo de escrita"
+ },
+ {
+  "id": "acm-023",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-024",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-025",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo não é artigo completo (resumo/poster/trabalho em andamento)"
+ },
+ {
+  "id": "acm-026",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-027",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelo gera/imita estilo de escrita de autor, usuário ou persona"
+ },
+ {
+  "id": "acm-028",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo não é artigo completo (resumo/poster/trabalho em andamento)"
+ },
+ {
+  "id": "acm-029",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Estilo/autor mencionado, mas resumo ambíguo quanto à imitação"
+ },
+ {
+  "id": "acm-030",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "acm-031",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo não é artigo completo (resumo/poster/trabalho em andamento)"
+ },
+ {
+  "id": "acm-032",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo não é artigo completo (resumo/poster/trabalho em andamento)"
+ },
+ {
+  "id": "acm-033",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo não é de escrita (imagem, moda, fala, escrita à mão)"
+ },
+ {
+  "id": "acm-034",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo não é artigo completo (resumo/poster/trabalho em andamento)"
+ },
+ {
+  "id": "acm-035",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-036",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-037",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: sem imitação de estilo de escrita de pessoa/grupo"
+ },
+ {
+  "id": "acm-038",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Estilo/autor mencionado, mas resumo ambíguo quanto à imitação"
+ }
+]

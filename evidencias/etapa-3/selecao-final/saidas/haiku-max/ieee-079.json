@@ -1,0 +1,21 @@
+{
+  "arquivo": "ieee-079",
+  "rotulo_q1_principal": "treino do zero",
+  "foco_em_estilo": "parte",
+  "q1_nota": 2,
+  "q1_evidencia": "Specifically, we draw sequences from texts that we know have been written by A, thus attaining a LM that tries to imitate the author",
+  "q1_pagina": 5,
+  "q2_nota": 1,
+  "q2_evidencia": "We limit the dataset to 5 authors selected randomly with 1,000 chunks each (see below)",
+  "q2_pagina": 8,
+  "q3_nota": 2,
+  "q3_evidencia": "we employ DistilGPT2 [53], a smaller model (82M parameters versus the 124 M parameters of the standard version of GPT-2)",
+  "q3_pagina": 5,
+  "q4_nota": 1,
+  "q4_evidencia": "we compute the relative improvement of the classifier trained on the augmented dataset compared to the same classifier trained exclusively on the original training set",
+  "q4_pagina": 8,
+  "nota_total": 6,
+  "ultima_pagina_lida": 15,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "Tabelas 1 a 4 aparecem só com a legenda no texto extraído. Se a Tabela 1 trouxer o número de textos e de autores, a nota de Q2 pode subir para 2. O texto não diz se o DistilGPT2 é ajustado ou treinado do zero, por isso o rótulo de Q1 é uma escolha."
+}

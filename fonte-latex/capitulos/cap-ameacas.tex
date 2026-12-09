@@ -1,0 +1,22 @@
+\chapter{Ameaças à Validade}
+\label{cap:ameacas}
+
+Todo mapeamento sistemático está sujeito a decisões de escopo e de execução que podem influenciar os resultados. A seguir, organizam-se as principais ameaças à validade deste estudo e as medidas adotadas para reduzi-las.
+
+\section{Validade de construção e cobertura da busca}
+
+As buscas restringiram-se a duas bases digitais (IEEE Xplore e ACM Digital Library), sem busca em repositórios de \textit{preprints} (como arXiv), na ACL Anthology ou por \textit{snowballing} \citep{wohlin2014}. Essa escolha garante que os trabalhos incluídos tenham passado por revisão por pares em periódicos ou conferências, mas pode deixar de fora estudos muito recentes em processamento de linguagem natural publicados em outras conferências ou disponíveis apenas como \textit{preprint}.
+
+Além disso, na ACM Digital Library a consulta foi limitada a título, resumo e palavras-chave para manter equivalência com o campo \textit{All Metadata} da IEEE Xplore, e apenas a primeira variação refinada da string foi levada adiante. Trabalhos que tratam de reprodução de estilo usando outros termos (fora dos dois blocos da string) podem não ter sido recuperados. A janela temporal a partir de 2023 e o filtro de idiomas (inglês e português) também delimitam o recorte ao período atual dos LLMs e às línguas cobertas pelas bases pesquisadas.
+
+\section{Validade interna e uso de inteligência artificial}
+
+O mapeamento foi conduzido por um revisor único, o que traz risco natural de viés de interpretação nas decisões de inclusão e na síntese. Para mitigar esse risco nas etapas de maior volume, a triagem por título e resumo usou duas execuções independentes do mesmo modelo de IA (concordância de 92,1\% e kappa de 0,82), com checagem paralela em outro modelo (Claude Opus 5.5, kappa de 0,88), e a leitura integral dos 35 artigos foi conferida manualmente nos casos limítrofes e reavaliada por outros dois modelos (Opus 5.5 e Fable 5.2).
+
+Na extração inicial de dados, um script verificou que todos os 60 trechos citados existiam literalmente nas páginas indicadas dos PDFs. Mesmo assim, o uso de agentes de IA traz limites conhecidos: cada modelo rodou apenas uma vez por etapa, o texto extraído de PDFs pode embaralhar tabelas complexas e modelos diferentes divergiram moderadamente na leitura completa dos casos de personalização (kappa de 0,52 entre Gemini e Opus sobre os 35 artigos). Por esse motivo, os 5 artigos finais foram lidos e auditados diretamente na íntegra antes da redação dos resultados e da discussão.
+
+\section{Validade externa e viés de seleção da Etapa 3}
+
+O corte de 15 estudos incluídos para 5 estudos analisados em profundidade introduz um viés de seleção assumido de forma transparente: o painel de quatro modelos priorizou artigos com maior \textbf{completude de relato} nas quatro perguntas de pesquisa, e não uma amostra aleatória dos 15 trabalhos. Isso favorece estudos que descrevem melhor seus experimentos, mas reduz a generalização das proporções observadas (por exemplo, a fração exata de modelos compactos ou de técnicas de ajuste fino) para o universo completo dos 15 artigos.
+
+A substituição manual do quarto colocado do ranking bruto (\texttt{ieee-085}) pelo sexto colocado (\texttt{acm-010}) também constitui uma intervenção subjetiva do pesquisador. Ela foi registrada integralmente no diário de pesquisa e justificada por critérios objetivos observados na leitura (baixa qualidade técnica, erros matemáticos e foco apenas parcial em estilo no \texttt{ieee-085}, contra foco central em pastiche literário no \texttt{acm-010}). Por fim, a manutenção dos outros 10 artigos registrados para a dissertação permitirá, em etapa posterior, verificar se os padrões encontrados nos 5 estudos se mantêm no conjunto integral.

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "ieee-003",
+  "title": "PREF: A Personalized Retrieval-Evolution Framework for Enhancing Large Language Models on General Text Tasks",
+  "venue": "2025 International Joint Conference on Neural Networks (IJCNN)",
+  "year": "2025",
+  "tipo": "Conference Publication",
+  "abstract": "With the maturation and advancement of large language models (LLMs), personalizing content generation has emerged as a significant challenge. Traditional approaches rely on retrieving historical data from users with similar queries and either retraining small language models or fine-tuning large models for specific tasks, both requiring substantial computational resources and maintenance. To take advantage of the increasing capabilities and cost-effectiveness of publicly deployed LLMs, we propose the Personalized Retrieval-Evolution Framework (PREF). This framework innovatively combines historical data retrieval with cost-effective LLM API calls as evaluation functions through strategic prompt reuse. Additionally, it employs genetic algorithms to identify keywords that best characterize user styles and characteristics. Our approach surpasses conventional methods that combine fine-tuned smaller models with historical data retrieval, while eliminating the computational overhead associated with repeated model training during task transitions. The framework demonstrates a more efficient and adaptable solution for personalized content generation in the era of large language models.",
+  "juiz_A": {
+   "decisao": "incluir",
+   "codigo": "I",
+   "motivo": "Geração personalizada com LLM capturando estilos do usuário a partir do histórico"
+  },
+  "juiz_B": {
+   "decisao": "talvez",
+   "codigo": "T2",
+   "motivo": "Personalização por histórico cita estilos do usuário, mas de forma vaga"
+  }
+ },
+ {
+  "id": "ieee-056",
+  "title": "AIE-FND: Enhancing UAV-Based Fake News Detection Technique via AI-Generated Insights From Media Experts",
+  "venue": "IEEE Transactions on Consumer Electronics",
+  "year": "2025",
+  "tipo": "Journals & Magazine",
+  "abstract": "Fake news proliferation poses a growing threat to information credibility. Current researches mainly focuses on analyzing news content and external resources for fake news detection. External resources are known to boost detection accuracy. However, the abundance of external sources implies a wider spread of fake news, which creates a conflict with the high demands for real-time detection. This paper introduces a novel approach, AI-Generated Expert Comments for Enhanced Fake News Detection (AIE-FND), which utilizes large language models (LLMs) to simulate expert-like comments, replacing external resources. We construct expert profiles through in-depth interviews with 30 journalists and scholars, capturing key characteristics such as demographics, the Big Five personality traits, and writing style. The LLMs generate expert-like comments based on these profiles, using the Role-Background-Objectives-Condition (RBOC) prompt method. Then, by splitting comments based on different perspectives, the model can capture the characteristics of news comments from various aspects, thereby reducing the risk of bias and incorrect judgments caused by a single perspective. Experiments on three datasets show that AIE-FND significantly improves detection, particularly in the early detection phase when the number of actual comments is limited.",
+  "juiz_A": {
+   "decisao": "incluir",
+   "codigo": "I",
+   "motivo": "LLM gera comentários imitando perfil e estilo de escrita de especialistas"
+  },
+  "juiz_B": {
+   "decisao": "talvez",
+   "codigo": "T2",
+   "motivo": "LLM simula comentários de especialistas com perfil de estilo de escrita"
+  }
+ },
+ {
+  "id": "ieee-075",
+  "title": "CAP-FL: A Context-Aware Personalized Federated Learning Framework for Next-Word Prediction",
+  "venue": "2026 2nd International Conference on Big Data & Machine Learning (ICBDML)",
+  "year": "2026",
+  "tipo": "Conference Publication",
+  "abstract": "In modern smart text interfaces, Next-Word Prediction (NWP) processes play an important part. However, the traditional approach to training such systems was done in a centralized location, which has created serious concerns related to user privacy and system scalability. Federated Learning system scalability. Federated Learning (FL) is a new technology that solves these challenges by allowing people to work together on training models to create new smart text interfaces without ever sharing raw data. While FL improves privacy preservation, conventional FL operations are not yet effective when working with Non-Independent and Identically Distributed (Non-IID) client datasets. The Context-Aware and Personalized Federated Learning (CAP-FL) process presented in this paper is an innovative concept for developing a personalized next-word prediction model based on GPT-2 inside a federated structure. It employs a two-tiered personalization process that includes: (1) Explicit Feature-Based Clustering, which groups clients with the same text style or genre, and (2) Context Token Injection (CTI), which prepends structured metadata tokens (e.g., play, genre, scene, and character) before the input sequences to enhance contextual conditioning. The experimental results obtained from testing with the Shakespeare Non-IID dataset demonstrate that CAP-FL is superior to existing standard FL algorithms such as FedAvg and FedProx, achieving lower cross-entropy loss, reduced perplexity, and higher prediction accuracy. In conclusion, CAP-FL is scalable, interpretable, and privacy-preserving, while supporting personalized text generation in federated environments. Future work will explore adaptive parameter tuning and parameter-efficient fine-tuning methods such as LoRA to further reduce communication overhead.",
+  "juiz_A": {
+   "decisao": "talvez",
+   "codigo": "T1",
+   "motivo": "Predição de próxima palavra personalizada por usuário"
+  },
+  "juiz_B": {
+   "decisao": "incluir",
+   "codigo": "I",
+   "motivo": "Predição de palavras GPT-2 personalizada por estilo de texto dos clientes"
+  }
+ },
+ {
+  "id": "ieee-086",
+  "title": "Investigating the Role of Metaphors in Human-AI Conversation and Engagement",
+  "venue": "2024 IEEE International Conference on Data Mining Workshops (ICDMW)",
+  "year": "2024",
+  "tipo": "Conference Publication",
+  "abstract": "Metaphorical expressions are widely used in daily communication between humans to improve the understanding of both complex and abstract concepts. However, it is unclear whether the usage of metaphorical language is helpful for enhancing the conversational engagement between humans and AI. In this work, we leverage a state-of-the-art computational metaphor processing tool to gain insights from human and ChatGPT conversations. Our quantitative analysis finds that although metaphors may enhance the quality of human-AI interactions, they do not directly lead to higher levels of conversational engagement, which is measured by the duration of the conversation. However, regression analysis shows a notable relationship between user and ChatGPT metaphor usage, suggesting that ChatGPT is adept at reflecting the linguistic style of users, especially in terms of metaphorical language. Additional topic modeling and concept mapping analyses further explored the patterns of metaphorical language across various engagement levels and topics in user and ChatGPT messages.",
+  "juiz_A": {
+   "decisao": "excluir",
+   "codigo": "E5",
+   "motivo": "Uso de metáforas em conversas com ChatGPT"
+  },
+  "juiz_B": {
+   "decisao": "talvez",
+   "codigo": "T2",
+   "motivo": "Analisa se ChatGPT reflete estilo dos usuários, foco em metáforas"
+  }
+ },
+ {
+  "id": "ieee-088",
+  "title": "Generation of Urdu Ghazals using Deep Learning",
+  "venue": "2023 International Conference on Frontiers of Information Technology (FIT)",
+  "year": "2023",
+  "tipo": "Conference Publication",
+  "abstract": "Poetry generation is a branch of text generation that demands a high level of linguistic proficiency and creativity. The Urdu language, renowned for its rich poetic tradition, encompasses a diverse collection of poets, each possessing a unique writing style. This research explores the automatic generation of Urdu poetry, specifically Urdu ghazals which hold a significant cultural value using natural language processing (NLP) techniques including deep learning. The dataset used consists of 17,609 couplets from the works of 15 renowned Urdu ghazal poets. We use three different approaches for poetry generation which include (a) the n-gram probabilistic model, (b) deep learning models such as LSTM and GRU, and (c) the state-of-the-art GPT-2 model. BLEU scores for each of these were (a) 0.5 for the n-gram model, (b) 0.1 for LSTM and GRU and, (c) 0.6 for the GPT-2 model, which was the highest overall score. In addition to the BLEU score, other metrics such as rhyming score and human evaluation were considered for evaluating the generated poetry. This research is the first to use transformer-based models for Urdu poetry generation, which enables aspiring poets to learn from and be inspired by the rich tradition of Urdu poetry.",
+  "juiz_A": {
+   "decisao": "incluir",
+   "codigo": "I",
+   "motivo": "GPT-2 gera ghazals a partir de poetas urdus"
+  },
+  "juiz_B": {
+   "decisao": "talvez",
+   "codigo": "T2",
+   "motivo": "Gera ghazais com GPT-2, não fica claro se imita poetas específicos"
+  }
+ },
+ {
+  "id": "acm-024",
+  "title": "Research on Multimodal Document Structured Parsing and Summary Generation",
+  "venue": "CACG '26: Proceedings of the 3rd International Conference on Computer Application and Computer Graphics",
+  "year": "2026",
+  "tipo": "RESEARCH-ARTICLE",
+  "abstract": "Traditional document processing systems often exhibit limited parsing accuracy when handling complex layouts, such as multi-column documents and heterogeneous tables. Meanwhile, large language models (LLMs) lack effective control over writing style and task-specific constraints in document summarization. To address these issues, this paper proposes a multimodal document structured parsing and controllable summarization framework for general-purpose document processing. The framework integrates OCR recognition, layout analysis, and semantic understanding to achieve accurate extraction of document elements and logical structures through multimodal feature learning. In addition, a style-aligned controllable summarization mechanism is designed to satisfy the requirements of summary standardization and customization. Experimental results show that the proposed framework achieves over 85% parsing accuracy and significantly outperforms baseline LLMs in terms of style similarity and constraint compliance. The proposed method provides an effective solution for the intelligent management and digital transformation of large-scale heterogeneous documents.",
+  "juiz_A": {
+   "decisao": "excluir",
+   "codigo": "E5",
+   "motivo": "Resumos com estilo padronizado, não de pessoa"
+  },
+  "juiz_B": {
+   "decisao": "talvez",
+   "codigo": "T2",
+   "motivo": "Sumarização alinhada a estilo, não fica claro de quem é o estilo"
+  }
+ }
+]

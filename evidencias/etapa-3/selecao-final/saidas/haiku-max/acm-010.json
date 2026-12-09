@@ -1,0 +1,21 @@
+{
+  "arquivo": "acm-010",
+  "rotulo_q1_principal": "prompting",
+  "foco_em_estilo": "central",
+  "q1_nota": 2,
+  "q1_evidencia": "The machine-written ones were obtained by few-shot prompting, and by giving the LLMs the human text they were supposed to imitate",
+  "q1_pagina": 2,
+  "q2_nota": 2,
+  "q2_evidencia": "The machine-written ones were obtained by few-shot prompting, and by giving the LLMs the human text they were supposed to imitate: Mateiu Caragiale's Sub pecetea tainei and Albala's Nis, te cires, e.",
+  "q2_pagina": 2,
+  "q3_nota": 1,
+  "q3_evidencia": "ChatGPT4o1, Claude Haiku2, Gemini 1.5 pro3, Qwen 2.5 72b instruct4, Wizzard LM2 8x22b, and Llama 3.1 70b Turbo",
+  "q3_pagina": 2,
+  "q4_nota": 2,
+  "q4_evidencia": "From its default 86 available features for the Romanian dictionary [8, 12], for all 24 texts in our dataset, we selected 32 relevant features for authorship studies",
+  "q4_pagina": 3,
+  "nota_total": 7,
+  "ultima_pagina_lida": 8,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "Tabela 1 saiu embaralhada na extração, com 24 textos no total. O prompt mostra o exemplo só como '...', então não fica claro se entra o romance inteiro. Claude Haiku aparece sem versão, e os outros cinco modelos têm versão ou tamanho."
+}

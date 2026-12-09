@@ -1,0 +1,42 @@
+[
+  {
+    "arquivo": "acm-021",
+    "estilo_alvo": "usuário individual (estilo de anotação de cada participante)",
+    "q1_rotulo": "prompting",
+    "q1_descricao": "O NoTeeline expande micronotas do usuário em notas completas com GPT-4-Turbo. O prompt traz a micronota, a transcrição do vídeo e exemplos de notas do próprio usuário (few-shot) coletados no onboarding.",
+    "q1_evidencia": "Reference examples help to understand users' writing style (D2).",
+    "q1_pagina": 4,
+    "q2_resposta": "3 exemplos por usuário (micronota e nota completa de 3 clipes curtos), coletados uma vez no onboarding. 12 participantes, cada um com seus próprios exemplos. Os exemplos entram no prompt, sem treino.",
+    "q2_evidencia": "Users watch three short clips (20-30 seconds each); and provide a keypoint as well as the corresponding full note for each clip (Figure 2).",
+    "q2_pagina": 4,
+    "q3_modelos": "GPT-4-Turbo (OpenAI)",
+    "q3_evidencia": "using the OpenAI model, GPT-4-Turbo with hyperparameters set to temperature = 0.5, seed = 1.",
+    "q3_pagina": 6,
+    "q4_rotulo": "estilometria; automática com métrica de texto; avaliação humana",
+    "q4_descricao": "Análise estilométrica com curva característica de Mendenhall e distância qui-quadrado de Kilgarriff, comparando notas expandidas com e sem exemplos do onboarding contra a nota manual (melhora média de 8,33%). Também há autoavaliação de consistência de estilo por 12 participantes (média 5,5 em 7).",
+    "q4_evidencia": "we conduct a stylometric analysis [2, 42, 70] using Mendenhall's composition characteristic curve [48] and Kilgariff's Chi-Squared [36] methods",
+    "q4_pagina": 8,
+    "avaliador_modelos": "SBERT (similaridade micronota/nota), HHEM (fatualidade), GRUEN (qualidade linguística). Nenhum LLM como juiz.",
+    "observacao": "O foco do artigo é anotação de vídeo. O estilo do usuário é um dos objetivos (D2), mas não o único. Os exemplos são fixos do onboarding, não recuperados por busca."
+  },
+  {
+    "arquivo": "acm-027",
+    "estilo_alvo": "21 autores árabes específicos (literatura), incluindo Taha Hussein, Naguib Mahfouz e Shakespeare traduzido",
+    "q1_rotulo": "ajuste fino; agente; transferência de estilo",
+    "q1_descricao": "Reescreve texto formal neutro (MSA) no estilo de um autor alvo com LLM ajustado com LoRA. Um segundo LLM ajustado identifica o autor e, se errar, o texto é refeito. Também compara zero-shot, ajuste com todos os autores (FA) e com um autor (FS).",
+    "q1_evidencia": "Initially, the input text is processed through a fine-tuned LLM designed for style adaptation, generating a transformed version (TT) that reflects the targeted author's style.",
+    "q1_pagina": 10,
+    "q2_resposta": "21 autores, 10 livros por autor. 7 livros por autor no treino (de 399 a 3735 parágrafos por autor), 1 na validação e 2 no teste. Os textos entram no treino (LoRA). No zero-shot não há textos, só o nome do autor no prompt. Sem few-shot.",
+    "q2_evidencia": "samples from two books were allocated to the test set, while one book was designated for validation. The remaining seven books per author were utilized for the training set.",
+    "q2_pagina": 7,
+    "q3_modelos": "AceGPT-v2-8B-Chat; Jais-Family-13B-Chat (cerca de 13B); Llama-3 8B-Instruct; AraT5v2-base-1024 (cerca de 220M, não LLM). O agente final usa AceGPT-FA.",
+    "q3_evidencia": "Specifically, we used AceGPT-v2-8B-Chat with our experiment work.",
+    "q3_pagina": 11,
+    "q4_rotulo": "automática com métrica de texto; classificador ou verificador de autoria",
+    "q4_descricao": "BLEU, CHRF, COMET e BERTScore sobre o conjunto de teste de cada um dos 21 autores. Um classificador de autoria (Jais com LoRA) avalia acurácia e F1 e também faz parte do agente. Sem avaliação humana, citada como trabalho futuro.",
+    "q4_evidencia": "we assess the effectiveness of style transfer models using four evaluation metrics (BLEU, CHRF, BERTScore, and COMET )",
+    "q4_pagina": 12,
+    "avaliador_modelos": "Jais-Family-13B-Chat com LoRA como classificador de autoria (acurácia 0,922), usado também dentro do agente; COMET e BERTScore como métricas neurais.",
+    "observacao": "GPT-4o mini (gpt-4o-mini-2024-07-18) só foi usado para criar o dataset paralelo (texto do autor para estilo formal neutro), não para gerar no estilo alvo. O texto extraído do PDF perdeu os caracteres árabes."
+  }
+]

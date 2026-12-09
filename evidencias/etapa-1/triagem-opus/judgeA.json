@@ -1,0 +1,764 @@
+[
+ {
+  "id": "ieee-001",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Resumo estendido de apresentação sobre ensino de escrita"
+ },
+ {
+  "id": "ieee-002",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Alinhamento a preferências por avaliações, sem estilo de escrita"
+ },
+ {
+  "id": "ieee-003",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Geração personalizada com LLM capturando estilos do usuário a partir do histórico"
+ },
+ {
+  "id": "ieee-004",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Avalia LLMs imitando estilo de autores humanos específicos"
+ },
+ {
+  "id": "ieee-005",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLM ajustado em notícias da instituição para reproduzir seu estilo"
+ },
+ {
+  "id": "ieee-006",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Marca d'água em LLM, não reproduz estilo de pessoa"
+ },
+ {
+  "id": "ieee-007",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Classificação de textos jurídicos, sem geração"
+ },
+ {
+  "id": "ieee-008",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Recuperação de prompts de transferência de estilo genérico"
+ },
+ {
+  "id": "ieee-009",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de moda e vestuário"
+ },
+ {
+  "id": "ieee-010",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Recuperação texto-vídeo, sem geração de estilo"
+ },
+ {
+  "id": "ieee-011",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de fala em reconhecimento de voz"
+ },
+ {
+  "id": "ieee-012",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Identificação da origem de texto gerado, sem geração"
+ },
+ {
+  "id": "ieee-013",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de texto gerado por LLM"
+ },
+ {
+  "id": "ieee-014",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Detecção de erros em tradução japonesa"
+ },
+ {
+  "id": "ieee-015",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "LLM de aconselhamento psicológico, sem estilo de pessoa ou grupo"
+ },
+ {
+  "id": "ieee-016",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Recuperação de leis com LLM, fora do tema"
+ },
+ {
+  "id": "ieee-017",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Compressão de memórias do usuário para geração personalizada"
+ },
+ {
+  "id": "ieee-018",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personalização de testes educacionais por preferências de apresentação"
+ },
+ {
+  "id": "ieee-019",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Agente de planejamento de viagem personalizado, sem estilo de escrita"
+ },
+ {
+  "id": "ieee-020",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Recomendador conversacional com estilo linguístico do usuário, papel na geração incerto"
+ },
+ {
+  "id": "ieee-021",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Atribuição de autoria em turco, sem geração"
+ },
+ {
+  "id": "ieee-022",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Geração personalizada de imagens"
+ },
+ {
+  "id": "ieee-023",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Análise de mudança de estilo em manchetes, sem geração"
+ },
+ {
+  "id": "ieee-024",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLMs ajustados geram frases no estilo de romancistas"
+ },
+ {
+  "id": "ieee-025",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de fala em síntese de voz"
+ },
+ {
+  "id": "ieee-026",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Detecção e correção de alucinações"
+ },
+ {
+  "id": "ieee-027",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLM gera dados para transferência de estilo, incluindo Shakespeare"
+ },
+ {
+  "id": "ieee-028",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personalidade em LLMs, não estilo de pessoa ou grupo"
+ },
+ {
+  "id": "ieee-029",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Geração personalizada de atividades acadêmicas"
+ },
+ {
+  "id": "ieee-030",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Análise de autoria e detecção de plágio"
+ },
+ {
+  "id": "ieee-031",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personalidade e corporificação em agentes conversacionais"
+ },
+ {
+  "id": "ieee-032",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Agente LLM para tráfego marítimo"
+ },
+ {
+  "id": "ieee-033",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Agente que imita estilo linguístico de pessoas reais com LLM"
+ },
+ {
+  "id": "ieee-034",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Sistema de RSL emula estilo de escrita de textos acadêmicos fornecidos"
+ },
+ {
+  "id": "ieee-035",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Aumento de dados para tradução automática"
+ },
+ {
+  "id": "ieee-036",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Simplificação de texto para crianças"
+ },
+ {
+  "id": "ieee-037",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Geração de resumos e discriminação para desafio NIST"
+ },
+ {
+  "id": "ieee-038",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Modelo de linguagem para gerar testes de código"
+ },
+ {
+  "id": "ieee-039",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Detecção de sarcasmo com LLMs"
+ },
+ {
+  "id": "ieee-040",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Revisão sobre RAG para notas de pacientes"
+ },
+ {
+  "id": "ieee-041",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Melhora modelos de imitação de autor com geração neural"
+ },
+ {
+  "id": "ieee-042",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Análise linguística de clássicos chineses, sem geração de estilo"
+ },
+ {
+  "id": "ieee-043",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Treinamento para competições de programação"
+ },
+ {
+  "id": "ieee-044",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Chatbot infantil com GPT, sem estilo de pessoa"
+ },
+ {
+  "id": "ieee-045",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Correção de alucinações preservando estilo, não reproduz pessoa"
+ },
+ {
+  "id": "ieee-046",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de notícias falsas"
+ },
+ {
+  "id": "ieee-047",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Geração de poesia com BiLSTM no estilo alvo"
+ },
+ {
+  "id": "ieee-048",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Melhoria de qualidade na geração de textos curtos"
+ },
+ {
+  "id": "ieee-049",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Manchetes personalizadas pelo histórico de leitura do usuário"
+ },
+ {
+  "id": "ieee-050",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Correção automática de redações e detecção de IA"
+ },
+ {
+  "id": "ieee-051",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Análise de estilo e posicionamento no Reddit, sem geração"
+ },
+ {
+  "id": "ieee-052",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Predição de parágrafos com traços de estilo, sem geração"
+ },
+ {
+  "id": "ieee-053",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Classificação de estilos de escrita acadêmica"
+ },
+ {
+  "id": "ieee-054",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Recomendação de estilo de moda"
+ },
+ {
+  "id": "ieee-055",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Compara estilo de chatbot e humanos, sem imitação"
+ },
+ {
+  "id": "ieee-056",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLM gera comentários imitando perfil e estilo de escrita de especialistas"
+ },
+ {
+  "id": "ieee-057",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Geração de imagens por difusão"
+ },
+ {
+  "id": "ieee-058",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Geração de requisitos em formato padronizado"
+ },
+ {
+  "id": "ieee-059",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Métricas para relatórios de tomografia"
+ },
+ {
+  "id": "ieee-060",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Geração de atas de reunião multilíngues"
+ },
+ {
+  "id": "ieee-061",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de fala em síntese de voz"
+ },
+ {
+  "id": "ieee-062",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Descrições de produtos a partir de dados estruturados"
+ },
+ {
+  "id": "ieee-063",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Geração personalizada de imagens"
+ },
+ {
+  "id": "ieee-064",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Atribuição de autoria em odia, sem geração"
+ },
+ {
+  "id": "ieee-065",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de texto gerado por máquina"
+ },
+ {
+  "id": "ieee-066",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Sistema de treino de negociação em realidade virtual"
+ },
+ {
+  "id": "ieee-067",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Classificação de rumores, sem geração"
+ },
+ {
+  "id": "ieee-068",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Geração de conteúdo com estilo configurável, não de pessoa"
+ },
+ {
+  "id": "ieee-069",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Revisão de aplicações do ChatGPT na educação"
+ },
+ {
+  "id": "ieee-070",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Análise de sentimento em texto misto"
+ },
+ {
+  "id": "ieee-071",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Recomendação de roupas"
+ },
+ {
+  "id": "ieee-072",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "GPT gera texto emocional mantendo estilo do autor"
+ },
+ {
+  "id": "ieee-073",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de texto gerado por IA"
+ },
+ {
+  "id": "ieee-074",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Phi-2 ajustado para poemas com estilo de autor"
+ },
+ {
+  "id": "ieee-075",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Predição de próxima palavra personalizada por usuário"
+ },
+ {
+  "id": "ieee-076",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Geração de moldes de roupas"
+ },
+ {
+  "id": "ieee-077",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Riscos jurídicos do ChatGPT"
+ },
+ {
+  "id": "ieee-078",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Classificação biomédica invariante ao estilo"
+ },
+ {
+  "id": "ieee-079",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Geradores imitam estilo de autor para verificação de autoria"
+ },
+ {
+  "id": "ieee-080",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de texto falso em redes sociais"
+ },
+ {
+  "id": "ieee-081",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Classificação de padrões em literatura, sem geração"
+ },
+ {
+  "id": "ieee-082",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Oculta estilo autoral via tradução, não reproduz"
+ },
+ {
+  "id": "ieee-083",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Análise e tradução de texto misto"
+ },
+ {
+  "id": "ieee-084",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Recria estilo linguístico de antepassados com geração de texto"
+ },
+ {
+  "id": "ieee-085",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "GPT-2 ajustado emula estilo linguístico do Bhagavad Gita"
+ },
+ {
+  "id": "ieee-086",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Uso de metáforas em conversas com ChatGPT"
+ },
+ {
+  "id": "ieee-087",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Resumo de patentes"
+ },
+ {
+  "id": "ieee-088",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "GPT-2 gera ghazals a partir de poetas urdus"
+ },
+ {
+  "id": "ieee-089",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Detecção de discurso de ódio"
+ },
+ {
+  "id": "ieee-090",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Linguagem de roteiros em financiamento coletivo"
+ },
+ {
+  "id": "acm-001",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Reescrita de prompts para geração personalizada, sem citar estilo"
+ },
+ {
+  "id": "acm-002",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "RAG com filtragem colaborativa para geração personalizada"
+ },
+ {
+  "id": "acm-003",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Memória hierárquica do histórico para geração personalizada"
+ },
+ {
+  "id": "acm-004",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Ferramenta de busca vetorial no navegador"
+ },
+ {
+  "id": "acm-005",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Reconhecimento de escrita à mão no ar"
+ },
+ {
+  "id": "acm-006",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Transferência de estilo de autor em histórias"
+ },
+ {
+  "id": "acm-007",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Viés de estilo em sistemas de recuperação"
+ },
+ {
+  "id": "acm-008",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Otimização de recuperação para personalização no LaMP"
+ },
+ {
+  "id": "acm-009",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Geração multimodal personalizada, principalmente imagens"
+ },
+ {
+  "id": "acm-010",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Avalia LLMs fazendo pastiche de autores romenos"
+ },
+ {
+  "id": "acm-012",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Reescrita para anonimizar estilo, não reproduz"
+ },
+ {
+  "id": "acm-013",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Compara RAG e PEFT para personalização no LaMP"
+ },
+ {
+  "id": "acm-014",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Análise de logs de interações com Bard"
+ },
+ {
+  "id": "acm-015",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de notícias falsas robusta a sentimento"
+ },
+ {
+  "id": "acm-016",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Estilo do usuário e alucinação médica"
+ },
+ {
+  "id": "acm-017",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Texto com aparência humana genérica para enganar detectores"
+ },
+ {
+  "id": "acm-018",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Comparação de tradução de LLMs"
+ },
+ {
+  "id": "acm-019",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de personalidade por estilo, sem geração"
+ },
+ {
+  "id": "acm-020",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção de rumores"
+ },
+ {
+  "id": "acm-021",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLM expande notas mantendo estilo de escrita do usuário"
+ },
+ {
+  "id": "acm-022",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "RAG personalizado por perfil, sem citar estilo"
+ },
+ {
+  "id": "acm-023",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personas avaliadas por opiniões, não estilo de escrita"
+ },
+ {
+  "id": "acm-024",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Resumos com estilo padronizado, não de pessoa"
+ },
+ {
+  "id": "acm-025",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo ABSTRACT, apresentação"
+ },
+ {
+  "id": "acm-026",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Sanitização de texto contra reidentificação"
+ },
+ {
+  "id": "acm-027",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLMs reescrevem texto árabe no estilo de autor alvo"
+ },
+ {
+  "id": "acm-028",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Trabalho em andamento"
+ },
+ {
+  "id": "acm-029",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Estudo de percepção de usuários, sem geração de estilo"
+ },
+ {
+  "id": "acm-030",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de escrita à mão"
+ },
+ {
+  "id": "acm-031",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Resumo estendido"
+ },
+ {
+  "id": "acm-032",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Resumo estendido"
+ },
+ {
+  "id": "acm-033",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Geração personalizada de imagens"
+ },
+ {
+  "id": "acm-034",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Pôster"
+ },
+ {
+  "id": "acm-035",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Plataforma de tradução literária"
+ },
+ {
+  "id": "acm-036",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Checagem de fatos explicável"
+ },
+ {
+  "id": "acm-037",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Análise de logs de chatbot de aconselhamento"
+ },
+ {
+  "id": "acm-038",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Tradução assistida preservando estilo pessoal, geração no estilo incerta"
+ }
+]

@@ -1,0 +1,21 @@
+{
+  "arquivo": "acm-006",
+  "rotulo_q1_principal": "transferência de estilo",
+  "foco_em_estilo": "central",
+  "q1_nota": 2,
+  "q1_evidencia": "the model utilizes two encoders, content encoder, and style encoder, to capture content features and style features based on content information texts and style label",
+  "q1_pagina": 2,
+  "q2_nota": 1,
+  "q2_evidencia": "In our article, we set the number of training samples for each dataset to be 2,316",
+  "q2_pagina": 23,
+  "q3_nota": 2,
+  "q3_evidencia": "We take T5-BASE [26] as the backbone model of generation stage",
+  "q3_pagina": 9,
+  "q4_nota": 2,
+  "q4_evidencia": "three native English speakers are hired on Amazon Mechanical Turk to evaluate generated texts based on three aspects: Style Transfer Accuracy (Sty.), Content Preservation (Con.), and Sentence Fluency (Flu.)",
+  "q4_pagina": 13,
+  "nota_total": 7,
+  "ultima_pagina_lida": 26,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "Não informa quantos autores há nos conjuntos de textos, e não nomeia o LLM da extração por prompt (Q2 e Q3). ChatGLM e ChatGPT aparecem sem versão, e o texto dá 0,5 bilhão de parâmetros na p. 15 contra 257,84M na p. 18. Fala em dois baselines, mas a Tabela 3 mostra três (p. 13)."
+}

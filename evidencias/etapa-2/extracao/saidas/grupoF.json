@@ -1,0 +1,22 @@
+[
+  {
+    "arquivo": "acm-029",
+    "estilo_alvo": "estilo de escrita informal (texto de mensagem, com gírias e AAVE) de cada participante negro americano, individualmente",
+    "q1_rotulo": "prompting",
+    "q1_descricao": "Estudo qualitativo com usuários. O entrevistador cola o texto escrito pelo participante no ChatGPT e pede, sem treino, que continue a história com 10 frases mantendo tom e vernáculo. O foco do artigo é a percepção dos usuários, não um método de geração.",
+    "q1_evidencia": "Continue my story with an additional ten more sentences ensuring to keep my tone and vernacular consistent.",
+    "q1_pagina": 8,
+    "q2_resposta": "Um texto por participante (história de pelo menos 5 linhas, escrita em cerca de 3 minutos), para 13 participantes (um autor por texto). O texto entra no prompt, sem treino.",
+    "q2_evidencia": "In at least 5 lines, we would like you to type out the story as if you were texting them now.",
+    "q2_pagina": 7,
+    "q3_modelos": "ChatGPT (versão e tamanho não informados)",
+    "q3_evidencia": "The screen sharing was then switched to the interviewer, who transferred the participant's output and prompted ChatGPT to continue writing",
+    "q3_pagina": 8,
+    "q4_rotulo": "avaliação humana",
+    "q4_descricao": "Entrevista semiestruturada e observação remota com 13 participantes. Eles opinam sobre o quanto a continuação do ChatGPT se parece com o que escreveriam. Análise temática qualitativa, sem métrica numérica.",
+    "q4_evidencia": "We focused on aspects such as their expectations of the output, the resemblance of the output to what they would produce themselves, and whether it met their anticipated results.",
+    "q4_pagina": 8,
+    "avaliador_modelos": "não se aplica (avaliação feita por participantes humanos; Google Docs e ChatGPT usados só como tecnologia observada)",
+    "observacao": "Estudo de IHC/CSCW sobre percepção de ferramentas de escrita com IA entre usuários negros. A reprodução de estilo é apenas uma tarefa pequena (ChatGPT continua a história do participante). Sem métrica automática. Não informa versão do ChatGPT."
+  }
+]

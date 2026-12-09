@@ -1,0 +1,126 @@
+\chapter{Metodologia}
+\label{cap:metodologia}
+
+Este estudo seguiu o processo de mapeamento sistemático descrito por \citet{petersen2008}, estruturado com o protocolo formal de \citet{kitchenham2004}. Todo o procedimento foi conduzido por um revisor único, com apoio auditável de modelos de linguagem em etapas específicas de triagem, extração e priorização. O pacote de evidências (consultas, planilhas, \textit{prompts} literais e saídas) está disponível mediante solicitação ao autor.
+
+\section{Perguntas de pesquisa}
+
+Quatro perguntas de pesquisa (QPs) nortearam a busca, a extração e a análise dos estudos primários:
+
+\begin{enumerate}
+    \item[\textbf{QP1:}] Quais abordagens são usadas para reproduzir o estilo de escrita de uma pessoa ou grupo com modelos de linguagem?
+    \item[\textbf{QP2:}] Quantos textos da pessoa ou do grupo são usados para o modelo aprender o estilo?
+    \item[\textbf{QP3:}] Quais modelos de linguagem são usados?
+    \item[\textbf{QP4:}] Como a fidelidade ao estilo é avaliada?
+\end{enumerate}
+
+O porte dos modelos (em especial a proporção de modelos compactos de até 8 bilhões de parâmetros) foi tratado como dimensão de classificação dentro da QP3, sem restringir a \textit{string} de busca, evitando eliminar estudos relevantes que comparam diferentes escalas.
+
+\section{Estratégia de busca e bases de dados}
+
+As buscas concentraram-se em duas bases digitais amplamente adotadas em Ciência da Computação e Engenharia de Software: IEEE Xplore e ACM Digital Library. Repositórios de \textit{preprints} (como arXiv) foram excluídos do escopo para restringir a análise a trabalhos revisados por pares. A janela temporal foi fixada a partir de 2023, período marcado pela consolidação dos LLMs instruídos em tarefas de geração controlada.
+
+Para construir a \textit{string} de busca, testaram-se inicialmente três variações na IEEE Xplore em 15/10/2026, combinando um bloco de modelos de linguagem (Bloco 1) com diferentes agrupamentos de termos sobre estilo (Bloco 2), ligados pelo operador \texttt{AND}. Nos testes preliminares, a inclusão dos termos genéricos \texttt{{\textquotedbl}AI{\textquotedbl}} e \texttt{{\textquotedbl}Artificial Intelligence{\textquotedbl}} no Bloco 1 trouxe ruído elevado (como moda, geração de imagens e reconhecimento de escrita à mão). Em 16/10/2026, por orientação acadêmica, o Bloco 1 foi refinado para manter apenas termos específicos de modelos de linguagem, incluindo \texttt{{\textquotedbl}SLMs{\textquotedbl}}, o que reduziu o retorno da primeira variação na IEEE de 171 para 90 registros sem perda aparente de artigos do tema. As variações 2 e 3 foram descartadas após comparação, mantendo-se a primeira variação refinada como \textit{string} definitiva:
+
+\begin{itemize}
+    \item \textbf{Bloco 1:} \texttt{{\textquotedbl}language model{\textquotedbl} OR {\textquotedbl}language models{\textquotedbl} OR {\textquotedbl}LLM{\textquotedbl} OR {\textquotedbl}LLMs{\textquotedbl} OR {\textquotedbl}SLM{\textquotedbl} OR {\textquotedbl}SLMs{\textquotedbl}}
+    \item \textbf{Bloco 2:} \texttt{{\textquotedbl}writing style{\textquotedbl} OR {\textquotedbl}author style{\textquotedbl} OR {\textquotedbl}authorial style{\textquotedbl} OR {\textquotedbl}personalized text generation{\textquotedbl} OR {\textquotedbl}personalized generation{\textquotedbl} OR {\textquotedbl}style imitation{\textquotedbl} OR {\textquotedbl}author imitation{\textquotedbl} OR {\textquotedbl}personal style{\textquotedbl} OR {\textquotedbl}linguistic style{\textquotedbl}}
+\end{itemize}
+
+Na IEEE Xplore, a consulta foi aplicada ao campo \textit{All Metadata} (excluindo \textit{Early Access}), com filtros de \textit{Conferences} e \textit{Journals} e anos de publicação a partir de 2023 (na interface, de 2023 até o limite superior oferecido, 2027), retornando 90 resultados. Na ACM Digital Library (21/10/2026), a busca inicial no campo \textit{All} (texto completo) retornou 1.384 registros. Para manter equivalência de escopo com a IEEE, a consulta foi reaplicada exclusivamente sobre título, resumo e palavras-chave (\textit{Title}, \textit{Abstract} e \textit{Keyword}), com filtro a partir de 2023 (\textit{E-Publication Date}), resultando em 38 resultados (34 \textit{Proceedings} e 4 \textit{Journals}).
+
+Somadas as duas bases, obtiveram-se 128 registros, todos com os respectivos arquivos PDF coletados. A remoção de duplicatas identificou 1 estudo presente em ambas as bases, restando 127 trabalhos únicos. A busca restringiu-se às consultas diretas nas duas bases, sem etapa adicional de \textit{snowballing} \citep{wohlin2014}.
+
+\section{Critérios de inclusão e exclusão}
+
+Os critérios aplicados na triagem dos 127 trabalhos únicos foram definidos de forma direta:
+
+\begin{itemize}
+    \item \textbf{Critério de inclusão (I1):} artigo completo publicado em periódico ou conferência a partir de 2023, em inglês ou português, que utilize modelo de linguagem para gerar, imitar ou reproduzir o estilo de escrita de uma pessoa ou grupo.
+    \item \textbf{Critérios de exclusão:}
+    \begin{itemize}
+        \item \textbf{E1:} ausência de geração de texto (trabalhos apenas de estilometria, atribuição de autoria ou detecção de texto sintético).
+        \item \textbf{E2:} foco em estilo que não é de escrita textual (imagem, moda, fala, música ou caligrafia).
+        \item \textbf{E3:} trabalho não completo (resumo estendido, pôster, capítulo de livro ou trabalho em andamento).
+        \item \textbf{E4:} idioma fora do inglês e do português.
+        \item \textbf{E5:} estudo fora do tema (incluindo personalização baseada apenas em preferências ou histórico sem reprodução de estilo de escrita).
+    \end{itemize}
+\end{itemize}
+
+Na primeira etapa de triagem, adotaram-se também dois códigos intermediários para evitar descarte precipitado: T1 (personalização por histórico ou perfil sem mencionar estilo explicitamente) e T2 (resumo insuficiente para decisão segura).
+
+\section{Processo de seleção em três etapas}
+
+A seleção dos estudos ocorreu em três etapas sucessivas, resumidas na Figura~\ref{fig:funil}.
+
+\begin{figure}[htb]
+\centering
+\caption{Fluxo de seleção dos estudos primários nas três etapas do mapeamento}
+\label{fig:funil}
+\begin{tikzpicture}[
+    node distance=0.55cm,
+    box/.style={rectangle, draw=black, rounded corners=2pt, align=center, text width=13.5cm, minimum height=0.85cm, font=\small},
+    arrow/.style={-{Stealth[length=2.5mm]}, thick}
+]
+    \node[box] (b1) {\textbf{Busca nas bases:} IEEE Xplore (90) + ACM Digital Library (38) = \textbf{128 registros}};
+    \node[box, below=of b1] (b2) {\textbf{Remoção de duplicatas:} 1 duplicata removida = \textbf{127 únicos}};
+    \node[box, below=of b2] (b3) {\textbf{Etapa 1 (título e resumo)}\\2 execuções independentes do mesmo modelo (Claude Sonnet 5.5) + arbitragem\\92 excluídos | 16 incluídos + 19 ``talvez'' = \textbf{35 para leitura completa}};
+    \node[box, below=of b3] (b4) {\textbf{Etapa 2 (texto completo + conferência manual):} Gemini incluiu 17\\Conferência manual removeu 2 (E5) = \textbf{15 estudos elegíveis}};
+    \node[box, below=of b4] (b5) {\textbf{Etapa 3 (seleção por completude e aderência)}\\Primeira seleção: painel de 4 modelos + substituição manual (5 estudos)\\Ampliação posterior: 5 estudos seguintes do ranking\\5 fora da síntese | \textbf{10 estudos selecionados para síntese}};
+
+    \draw[arrow] (b1) -- (b2);
+    \draw[arrow] (b2) -- (b3);
+    \draw[arrow] (b3) -- (b4);
+    \draw[arrow] (b4) -- (b5);
+\end{tikzpicture}
+\fonte{Elaboração própria}
+\end{figure}
+
+\subsection{Etapa 1: triagem por título e resumo}
+
+Os 127 trabalhos únicos foram avaliados em duas execuções independentes do mesmo modelo, o Claude Sonnet 5.5 (configuração no Quadro~\ref{quad:uso-ia}). As duas usaram o mesmo \textit{prompt}, sem acesso às decisões uma da outra. A concordância inicial entre as duas execuções foi de 92,1\% (117 de 127), com coeficiente kappa de 0,82 \citep{cohen1960}. As 10 divergências foram arbitradas por uma execução adicional do mesmo modelo. Ao final, 92 estudos foram excluídos, 16 foram incluídos e 19 ficaram marcados como ``talvez'', levando 35 artigos para a leitura completa. Uma repetição paralela de verificação com Claude Opus 5.5 obteve concordância interna de 95,3\% (kappa 0,88) e manteve 116 de 127 decisões iguais, servindo como checagem de consistência sem substituir o fluxo principal.
+
+\subsection{Etapa 2: leitura do texto completo e conferência manual}
+
+Os 35 artigos selecionados na Etapa 1 foram lidos na íntegra pelo modelo Gemini 3.8 Flash (configuração no Quadro~\ref{quad:uso-ia}), sem informação da decisão anterior e com instrução explícita para resolver o critério T1 (incluir apenas quando textos escritos pelo próprio usuário servem para reproduzir seu estilo). O modelo confirmou 12 dos 16 incluídos e aprovou 5 dos 19 ``talvez'', totalizando 17 trabalhos.
+
+Em seguida, 7 estudos limítrofes passaram por conferência manual da introdução e da conclusão. Dois trabalhos foram excluídos por E5, pois tratavam de compressão de memória e recuperação para personalização genérica, citando estilo apenas de passagem. Assim, 15 estudos primários compuseram o conjunto incluído do mapeamento (9 da IEEE e 6 da ACM). Uma repetição da leitura completa dos 35 artigos com Claude Opus 5.5 teve concordância moderada com o Gemini nos casos de personalização (kappa de 0,52). Os 15 estudos incluídos também foram reavaliados de forma independente com Claude Opus 5.5 e Claude Fable 5.2, que confirmaram a inclusão de todos.
+
+\subsection{Etapa 3: seleção dos 10 estudos para síntese aprofundada}
+\label{sec:etapa3}
+
+A extração inicial das quatro perguntas de pesquisa foi executada sobre os 15 estudos elegíveis com apoio de subagentes Claude Sonnet 5.5, exigindo cópia literal da evidência e número da página (todos os 60 trechos foram verificados por script contra o texto dos PDFs). Como diversos estudos desse conjunto apresentavam relatos parciais sobre volume de dados, versões de modelos ou avaliação direta de estilo, aplicou-se uma terceira etapa de filtragem, alinhada a práticas de síntese focalizada \citep{cartaxo2020}, para selecionar os estudos com relato mais completo e aderente para análise em profundidade. A seleção ocorreu em dois momentos: uma primeira seleção de 5 estudos e, depois dela, uma ampliação para 10.
+
+Para evitar escolha arbitrária, avaliou-se a completude do relato de cada um dos 15 artigos em relação às quatro QPs. Cada pergunta recebeu nota de 0 (não responde), 1 (responde em parte) ou 2 (responde por completo), somando de 0 a 8 pontos por artigo. A pontuação foi atribuída independentemente por um painel de quatro modelos: Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5 e Claude Fable 5.2 (configurações no Quadro~\ref{quad:uso-ia}). A ordenação combinada usou a média dos postos, com desempate pela soma das notas e limite máximo de 3 estudos com o mesmo rótulo principal na QP1. A correlação de postos de Spearman \citep{spearman1904} entre os modelos variou de 0,71 a 0,91, indicando boa estabilidade na ordenação.
+
+No ranking bruto do painel, quatro artigos empataram com nota máxima (32 pontos, posto médio 3,50): \citet{jemama2025}, \citet{rezaei2025}, \citet{chen2025} e \citet{rastogi2026}. Em quinto lugar ficou \citet{huq2025} (31 pontos, posto médio 4,75), seguido de perto por \citet{dinu2025} (31 pontos, posto médio 4,88). Durante a leitura integral de \citet{rastogi2026}, verificou-se que se tratava de um chatbot espiritual temático com baixa qualidade metodológica, erros matemáticos nas métricas de perda e perplexidade e pouca aderência ao objetivo central do mapeamento (3 dos 4 modelos do painel já haviam classificado seu foco em estilo apenas como parcial). Optou-se, portanto, por substituí-lo pelo sexto colocado da lista, \citet{dinu2025}, que investiga diretamente o pastiche literário de autores reais e foi classificado com foco central em estilo pelos quatro modelos.
+
+Assim, a primeira seleção reuniu 5 estudos primários: \citet{jemama2025}, \citet{rezaei2025}, \citet{chen2025}, \citet{huq2025} e \citet{dinu2025}. Esse conjunto reúne 3 estudos de \textit{prompting} e 2 de ajuste fino. A regra de no máximo 3 estudos com o mesmo rótulo principal na QP1 não chegou a excluir nenhum estudo. Os 5 primeiros do ranking bruto tinham 3 estudos de ajuste fino e 2 de \textit{prompting}, e a troca manual de \citet{rastogi2026} (ajuste fino) por \citet{dinu2025} (\textit{prompting}) inverteu essa proporção.
+
+Depois dessa primeira seleção, a síntese foi ampliada com os 5 estudos seguintes na ordem do ranking (posições 7 a 11), mantendo \citet{rastogi2026} fora: \citet{xia2025} (30 pontos, posto médio 6,12), \citet{abudalfa2026} e \citet{basoah2025} (28 pontos e posto médio 8,88 cada), \citet{corbara2024} (27 pontos, posto médio 10,00) e \citet{xue2023} (26 pontos, posto médio 10,62). O limite de 3 estudos por rótulo valeu apenas para a primeira seleção e não foi aplicado à ampliação. Com os 10 estudos, o rótulo principal \textit{prompting} aparece em 4 estudos e passa desse limite. Os demais rótulos principais são ajuste fino (3 estudos), transferência de estilo (1), agente (1) e treino de geradores por autor (1). Nos dois últimos, o painel empatou em 2 votos a 2 com ajuste fino. O painel registrou o último como ``treino do zero''. Neste texto adota-se o nome treino de geradores por autor, porque um dos geradores do estudo é pré-treinado.
+
+A composição final resultou, portanto, do ranking por completude do relato, da troca manual e da ampliação posterior, e não representa a distribuição das abordagens na literatura. Os outros 5 estudos elegíveis da Etapa 2 ficaram fora da síntese final e permanecem registrados na planilha de evidências.
+
+\section{Registro do uso de inteligência artificial}
+
+Em consonância com boas práticas de transparência em estudos secundários assistidos por modelos de linguagem \citep{felizardo2024}, o Quadro~\ref{quad:uso-ia} sintetiza todas as etapas em que modelos de IA foram empregados, os artefatos produzidos e as conferências realizadas.
+
+\begin{tabframed}[!htb]
+\centering
+\caption{Resumo do uso de ferramentas de inteligência artificial no mapeamento}
+\label{quad:uso-ia}
+\footnotesize
+\zebra
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Etapa} & \textbf{Modelo e ferramenta} & \textbf{Papel da IA} & \textbf{Verificação e limite} \\
+\midrule
+Etapa 1 (triagem título/resumo) & Claude Sonnet 5.5 (esforço high), Claude Code 2.1.306 & Duas execuções independentes do mesmo modelo e arbitragem de 10 divergências & Kappa 0,82, com checagem paralela em Opus 5.5 (kappa 0,88) \\
+Etapa 2 (texto completo) & Gemini 3.8 Flash (esforço high), agy 1.4.4 & Leitura integral dos 35 PDFs e decisão de inclusão & Conferência manual de 7 limítrofes e rechecagem com Opus 5.5 e Fable 5.2 \\
+Extração inicial (15 estudos) & Claude Sonnet 5.5, Claude Code & Respostas às 4 QPs com trecho literal e página & Script confirmou 60/60 trechos e páginas no texto dos PDFs \\
+Etapa 3 (painel de priorização) & Haiku 5.5 (esforço max), Sonnet 5.5 (xhigh), Opus 5.5 e Fable 5.2 (high), Claude Code & Nota de completude (0 a 8) para os 15 estudos & Script conferiu JSON, trechos e somas. Spearman de 0,71 a 0,91, uma troca manual e ampliação posterior pela ordem do ranking \\
+Auditoria técnica e apoio à redação & Antigravity CLI (modelos Gemini 4) e Claude Code (modelos Claude) & Auditoria de inconsistências nos artigos, revisão impessoal dos registros e apoio à redação & Revisão final e decisões metodológicas sob responsabilidade do autor \\
+\bottomrule
+\end{tabularx}
+\fonte{Elaboração própria}
+\end{tabframed}

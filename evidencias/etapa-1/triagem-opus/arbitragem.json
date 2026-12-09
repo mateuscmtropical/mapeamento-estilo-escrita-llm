@@ -1,0 +1,8 @@
+[
+ {"id":"ieee-003","decisao":"talvez","codigo":"T2","motivo":"Personalização com LLM por histórico cita estilos do usuário, mas não deixa claro se é estilo de escrita."},
+ {"id":"ieee-056","decisao":"incluir","codigo":"I","motivo":"LLM gera comentários imitando perfis de especialistas, incluindo o estilo de escrita deles, a partir de entrevistas."},
+ {"id":"ieee-075","decisao":"incluir","codigo":"I","motivo":"GPT-2 personalizado por cliente, agrupando por estilo de texto, gera texto adaptado a personagens de Shakespeare."},
+ {"id":"ieee-086","decisao":"excluir","codigo":"E5","motivo":"Estudo observacional de metáforas e engajamento. Espelhamento do estilo do usuário é achado secundário, sem proposta de reprodução."},
+ {"id":"ieee-088","decisao":"talvez","codigo":"T2","motivo":"GPT-2 gera ghazals treinado em 15 poetas. Não fica claro se reproduz estilo de poetas ou só o gênero."},
+ {"id":"acm-024","decisao":"excluir","codigo":"E5","motivo":"Estilo de resumo padronizado por requisitos de documento, não estilo de escrita de uma pessoa ou grupo."}
+]

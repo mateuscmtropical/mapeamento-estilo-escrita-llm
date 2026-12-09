@@ -1,0 +1,163 @@
+\chapter{Resultados}
+\label{cap:resultados}
+
+Este capítulo apresenta os resultados do mapeamento sistemático para os 10 estudos primários selecionados na Etapa 3. Primeiro, traça-se uma visão geral do conjunto analisado e, em seguida, respondem-se às quatro perguntas de pesquisa (QP1 a QP4).
+
+\section{Visão geral dos estudos selecionados}
+
+Os 10 trabalhos analisados em profundidade foram publicados entre 2023 e 2026 (1 em 2023, 1 em 2024, 7 em 2025 e 1 em 2026), em conferências internacionais (6 estudos) e em periódicos (4 estudos), distribuídos entre IEEE (5 estudos) e ACM (5 estudos). O conjunto abrange domínios variados. Na primeira seleção, há ensaios acadêmicos em inglês \citep{jemama2025}, romances do século XIX em inglês \citep{rezaei2025}, personificação de figuras reais chinesas em múltiplas tarefas \citep{chen2025}, anotações pessoais em vídeo \citep{huq2025} e pastiche literário em romeno \citep{dinu2025}. Na ampliação, entram transferência entre estilos de histórias curtas em inglês \citep{xia2025}, reescrita no estilo de autores com livros em árabe \citep{abudalfa2026}, mensagens informais de usuários negros americanos \citep{basoah2025}, falsificações de autoria em tuítes, ensaios, e-mails e romances em inglês \citep{corbara2024} e reescrita no estilo de escritores chineses \citep{xue2023}. A Tabela~\ref{tab:visao-geral} resume o perfil de cada estudo.
+
+\begin{table}[htbp]
+\centering
+\caption{Visão geral dos 10 estudos selecionados para análise aprofundada}
+\label{tab:visao-geral}
+\footnotesize
+\zebra
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Estudo} & \textbf{Veículo e ano} & \textbf{Idioma e domínio} & \textbf{Estilo-alvo} \\
+\midrule
+\citet{jemama2025} & IEEE UEMCON, 2025 & Inglês, ensaios acadêmicos & Autores individuais do corpus IvyPanda \\
+\citet{rezaei2025} & ACM/IEEE JCDL, 2025 & Inglês, literatura (séc. XIX) & 5 romancistas (Dickens, Austen, Twain, Alcott e Melville) \\
+\citet{chen2025} & IEEE IJCNN, 2025 & Chinês, 7 tarefas de texto & Figuras públicas e históricas reais (com e sem citações) \\
+\citet{huq2025} & ACM IUI, 2025 & Inglês, notas de vídeo & Estilo pessoal de anotação de cada participante \\
+\citet{dinu2025} & ACM PETRA, 2025 & Romeno, literatura (séc. XX) & 2 escritores romenos (Mateiu Caragiale e Radu Albala) \\
+\citet{xia2025} & ACM TKDD, 2025 (periódico) & Inglês, histórias curtas & 4 estilos: histórias cotidianas, contos de fadas, poesia e peças de Shakespeare (único autor individual) \\
+\citet{abudalfa2026} & ACM TALLIP, 2026 (periódico) & Árabe, obras literárias & 21 autores com livros em árabe (entre eles Taha Hussein e Naguib Mahfouz) \\
+\citet{basoah2025} & ACM PACMHCI, 2025 (periódico) & Inglês, mensagens informais & Escrita informal de cada um dos 13 participantes negros americanos, com gírias e inglês vernáculo afro-americano (AAVE) \\
+\citet{corbara2024} & IEEE Access, 2024 (periódico) & Inglês, tuítes, ensaios, e-mails e romances & Autores individuais de 5 conjuntos de dados (a imitação serve para gerar falsificações) \\
+\citet{xue2023} & IEEE CAC, 2023 & Chinês, romances e ensaios & 4 escritores chineses (Tang Jia San Shao, Qiong Yao, Mo Yan e Jin Yong) \\
+\bottomrule
+\end{tabularx}
+\fonte{Elaboração própria}
+\end{table}
+
+\section{QP1: Abordagens usadas para reproduzir o estilo}
+
+Os 10 estudos dividem-se em dois grupos. Em 4 deles, o estilo é reproduzido exclusivamente com \textit{prompting}, sem alterar os pesos do modelo \citep{jemama2025, huq2025, dinu2025, basoah2025}. Um desses 4 é um estudo qualitativo que só observa o uso de um \textit{prompt}, sem propor método \citep{basoah2025}. Nos outros 6, algum modelo é treinado ou ajustado. Pelo rótulo principal atribuído na Etapa 3, esses 6 são 3 de ajuste fino (\textit{fine-tuning}) \citep{rezaei2025, chen2025, xue2023}, 1 de transferência de estilo \citep{xia2025}, 1 de agente \citep{abudalfa2026} e 1 de treino de geradores por autor, parte deles do zero \citep{corbara2024}. Com o \textit{prompting}, são 5 rótulos de abordagem. Os rótulos se sobrepõem, porque os estudos de transferência de estilo e de agente também ajustam modelos pré-treinados. Essa composição decorre da seleção da Etapa 3 (Seção~\ref{sec:etapa3}) e não representa a distribuição das abordagens na literatura.
+
+Nos trabalhos de \textit{prompting}, o padrão dominante é o fornecimento de exemplos concretos escritos pelo autor no próprio contexto da entrada (\textit{few-shot} ou continuação). \citet{jemama2025} comparam quatro formatos de entrada sob condições controladas: \textit{zero-shot} (fornecendo apenas um perfil estatístico do autor, sem nenhum trecho real), \textit{one-shot} (o maior parágrafo do autor como âncora, pedindo texto sobre tema diferente), \textit{few-shot} (os dois maiores parágrafos) e \textit{completion} (continuação da primeira metade de um ensaio). O \textit{zero-shot} falhou em todos os modelos (abaixo de 7\% de acerto no verificador), enquanto fornecer 1 ou 2 parágrafos elevou a fidelidade (67,6\% a 94,7\% em \textit{one-shot} e 91\% a 100\% em \textit{few-shot}), chegando a 96,9\% a 100\% na continuação.
+
+\citet{huq2025} implementam o sistema NoTeeline para expandir micronotas rápidas em notas completas enquanto o usuário assiste a vídeos. O \textit{prompt} combina a micronota digitada, o trecho da transcrição do vídeo naquele instante e exemplos anteriores coletados uma única vez no \textit{onboarding} (sessão inicial em que o usuário fornece exemplos de suas notas), permitindo que o modelo imite abreviações, símbolos pessoais e extensão das frases do usuário. Já \citet{dinu2025} aplicam \textit{prompting} \textit{few-shot} com atribuição de papel (\textit{role-play}) para gerar pastiches literários longos (17.000 a 18.000 caracteres) continuando romances inacabados ou de referência de dois escritores romenos.
+
+\citet{basoah2025} não propõem um método de geração. O estudo é qualitativo, com entrevistas e observação de 13 usuários negros americanos de ferramentas de escrita com IA, e a reprodução de estilo é apenas uma parte dele. Em uma das tarefas, cada participante escreveu uma mensagem informal de pelo menos 5 linhas, e o entrevistador colou esse texto no ChatGPT com o pedido de continuar a história em 10 frases, mantendo o tom e o vernáculo. Há um único \textit{prompt}, sem comparação entre formatos.
+
+Nos trabalhos de ajuste fino, o estilo é incorporado aos pesos do modelo durante o treinamento. \citet{rezaei2025} comparam o ajuste fino completo (FFT) e o ajuste eficiente por LoRA sobre dados não paralelos. Cada frase de treino recebe uma etiqueta de um único token no início (\texttt{<0>} a \texttt{<4>}) identificando o romancista. Na geração, basta fornecer a etiqueta do autor (opcionalmente seguida de uma ou duas palavras iniciais) para condicionar o estilo da frase. O FFT superou o LoRA em fidelidade (82\% contra 73\% nas amostras de alta confiança), embora o LoRA tenha reduzido os parâmetros treináveis de cerca de 1,4 bilhão para 3,1 milhões e o armazenamento de 44 GB para 12 GB.
+
+\citet{chen2025} constroem o conjunto \textit{MRstyle} (com auxílio do GPT-4o) e realizam ajuste fino por instruções em dois cenários, originando o \textit{StyleRPA}. Para personagens com citações disponíveis, o modelo aprende a usar cadeia de raciocínio (CoT) para extrair traços linguísticos dessas citações antes de responder. Para personagens sem citações, o modelo infere o estilo a partir das citações de figuras semelhantes. O treinamento cobre 7 tarefas distintas (Diálogo, Dicionário, Redação, Geração de Histórias, Descrição de Produto, Comentário Musical e Perguntas Abertas).
+
+\citet{xue2023} também usam ajuste fino, mas no formato de transferência de estilo. O modelo pré-treinado T5PEGASUS é ajustado com perda de autoencoder com remoção de ruído (DAE), com um modelo para cada um dos 4 escritores chineses, e reescreve um texto de entrada no estilo do autor. A contribuição central do artigo é um algoritmo de ruído aplicado à entrada no teste, que preserva classes como substantivos, verbos, pronomes e pontuação. Sem esse ruído, o modelo tende a copiar a entrada em vez de imitar o autor.
+
+Os outros 3 estudos combinam abordagens. \citet{xia2025} propõem um modelo de transferência de estilo treinado sobre o T5-BASE, com dois codificadores (um de conteúdo e um de estilo) e um módulo de fusão. Um LLM, não identificado no artigo, extrai por \textit{prompt} o conteúdo de cada história, e o modelo aprende a reescrevê-lo a partir de um rótulo de estilo. Os 4 estilos são histórias cotidianas, contos de fadas, poesia e peças de Shakespeare. Só o último corresponde a um autor individual, de modo que o estudo trata sobretudo de transferência entre gêneros, e não da imitação de uma pessoa.
+
+\citet{abudalfa2026} montam um agente para reescrever texto em árabe padrão no estilo de um autor. Um LLM ajustado com LoRA gera a reescrita, e um segundo LLM ajustado tenta identificar o autor do texto gerado. Se o autor previsto não for o desejado, o texto é refeito com um \textit{prompt} modificado. O estudo também compara três configurações em cada modelo: \textit{zero-shot} (só com o nome do autor no \textit{prompt}), ajuste com todos os autores e ajuste com um único autor. O \textit{zero-shot} ficou bem abaixo do ajuste fino (BLEU médio de 10,25 contra 24,92 no AceGPT), e o ajuste com todos os autores superou o ajuste por autor.
+
+\citet{corbara2024} treinam geradores por autor para produzir falsificações, usadas como exemplos negativos no treino de um verificador de autoria. São 3 arquiteturas (uma rede recorrente GRU, um \textit{transformer} pequeno e o DistilGPT2, pré-treinado) e 2 estratégias de treino (como modelo de linguagem sobre os textos do autor ou em treino adversarial com WGAN-GP). A imitação é um meio. O objetivo do artigo é melhorar a verificação de autoria.
+
+\section{QP2: Quantidade de textos usados para aprender o estilo}
+
+A quantidade de textos de referência varia em ordens de grandeza conforme a abordagem adotada, como mostra a Tabela~\ref{tab:qp2}. Enquanto o \textit{prompting} busca resultados com poucos trechos por autor (de 1 parágrafo a 1 obra de referência), os estudos que treinam ou ajustam modelos demandam volumes muito maiores de dados estruturados. Um dos 10 estudos não informa a quantidade de textos usada \citep{xue2023}.
+
+\begin{table}[htbp]
+\centering
+\caption{Volume de textos de referência e forma de uso nos 10 estudos}
+\label{tab:qp2}
+\footnotesize
+\zebra
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}p{2.8cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Estudo} & \textbf{Uso dos textos} & \textbf{Autores / alvos} & \textbf{Quantidade de textos por autor} \\
+\midrule
+\citet{jemama2025} & \textit{Prompt} & 1.000 autores por modelo e condição & 0 textos (\textit{zero-shot}), 1 parágrafo (\textit{one-shot}), 2 parágrafos (\textit{few-shot}) ou metade do ensaio (\textit{completion}) \\
+\citet{huq2025} & \textit{Prompt} & 12 participantes individuais & 3 pares curtos (micronota e nota completa) coletados de 3 clipes de 20 a 30 segundos no \textit{onboarding} \\
+\citet{dinu2025} & \textit{Prompt} & 2 escritores romenos & 1 romance de cada autor para continuação (e 1 exemplo explícito no \textit{prompt} de Mateiu, sem tamanho especificado) \\
+\citet{basoah2025} & \textit{Prompt} & 13 participantes individuais & 1 texto informal de pelo menos 5 linhas por participante, escrito na própria sessão \\
+\citet{chen2025} & Treino e \textit{prompt} & 485 com citações e 947 sem citações & 3 a 10 citações reais por personagem-semente (3.208 citações no total) expandidas em 31.117 exemplos sintéticos de treino \\
+\citet{rezaei2025} & Treino & 5 romancistas do século XIX & 115.471 frases no corpus total (divisão exata por autor não informada), sem pares paralelos \\
+\citet{xia2025} & Treino & 4 estilos (só Shakespeare é autor individual) & 2.316 amostras de treino por estilo, mais 260 de validação e 260 de teste, sem pares paralelos \\
+\citet{abudalfa2026} & Treino & 21 autores & 10 livros por autor (7 no treino). De 399 a 3.735 parágrafos de treino por autor, em pares com versão neutra gerada pelo GPT-4o mini \\
+\citet{corbara2024} & Treino e \textit{prompt} & Autores de 5 conjuntos de dados & Trechos de 100 tokens do autor no treino do gerador. De 90 trechos de treino para 3 autores (PAN11) a 4.050 para 5 autores (Victoria, 810 por autor, de 1.000 no total). Na geração, os 5 primeiros tokens de um trecho do autor \\
+\citet{xue2023} & Treino & 4 escritores chineses & Não informado. O artigo cita apenas as obras representativas e a maioria dos romances e ensaios de cada autor \\
+\bottomrule
+\end{tabularx}
+\fonte{Elaboração própria}
+\end{table}
+
+Nos estudos de \textit{prompting}, nenhum modelo precisou de dezenas de documentos do usuário para começar a reproduzir traços estilísticos. Em \citet{huq2025}, apenas 3 notas curtas de \textit{onboarding} bastaram para reduzir em 8,33\% a distância estilométrica média em relação às notas manuais. Em \citet{jemama2025}, saltar de zero exemplos para apenas 1 ou 2 parágrafos produziu o maior ganho de todo o experimento. Por outro lado, em \citet{chen2025}, mesmo havendo apenas 3 a 10 citações reais por personagem, foi necessário sintetizar mais de 31 mil pares de instrução e resposta com o GPT-4o para treinar o modelo menor.
+
+Os estudos acrescentados repetem esse contraste e trazem ressalvas. Em \citet{basoah2025}, a continuação partiu de um único texto curto por participante, e os participantes relataram que o ChatGPT imitou mal o seu vernáculo. O estudo não variou a quantidade de texto, de modo que não permite concluir se mais texto mudaria esse resultado. \citet{abudalfa2026} reuniram 10 livros por autor e \citet{xia2025} usaram 2.316 amostras por estilo. Em \citet{abudalfa2026}, o \textit{few-shot} não foi testado porque os parágrafos longos não cabiam na janela de contexto dos modelos. Em \citet{corbara2024}, os próprios autores apontam a pouca quantidade de texto por autor como causa provável da baixa qualidade das imitações.
+
+\section{QP3: Modelos de linguagem utilizados}
+
+A Tabela~\ref{tab:qp3} lista os modelos geradores adotados em cada estudo e indica quais se enquadram na faixa de modelos compactos (SLMs, até 8 bilhões de parâmetros).
+
+Nota-se um padrão ligando QP1 e QP3: 5 dos 10 estudos adotaram modelos compactos (até 8B) como gerador principal, e todos eles treinaram ou ajustaram o modelo \citep{rezaei2025, chen2025, xia2025, abudalfa2026, corbara2024}. Em \citet{xue2023}, que também usa ajuste fino, o porte do modelo não é informado. Todos os 4 estudos que dependeram apenas de \textit{prompting} usaram modelos abertos de 14B a 72B (incluindo arquiteturas \textit{Mixture-of-Experts} como Mixtral 8x7B e WizardLM2 8x22B) ou modelos proprietários em nuvem, entre eles o ChatGPT sem versão informada em \citet{basoah2025}. Ainda assim, \citet{jemama2025} observaram que, dentro do conjunto de modelos abertos avaliados, o modelo menor da lista (Qwen 2.5 14B) superou modelos muito maiores (Qwen 2.5 32B e Llama-3.3-70B) nas condições \textit{one-shot} e \textit{few-shot}, sugerindo que o desenho do \textit{prompt} pesa mais do que o aumento puro de parâmetros.
+
+Entre os 5 estudos acrescentados na ampliação, o único teste de \textit{prompting} em modelos de até 8B é o \textit{zero-shot} de \citet{abudalfa2026}, sem nenhum exemplo de texto do autor, que ficou bem abaixo do ajuste fino nos mesmos modelos. O uso de um modelo compacto com treino também não garantiu bom resultado. Em \citet{abudalfa2026}, os geradores de 8B ficam exatamente no limite da faixa, e o agente ainda usa um modelo de 13B para identificar o autor. Em \citet{xia2025}, o modelo proposto teve acurácia de estilo menor do que a de ChatGLM e ChatGPT, usados como referência (54,13 contra 77,34 e 76,39 na tarefa de histórias cotidianas para Shakespeare). Em \citet{corbara2024}, o gerador mais complexo é o DistilGPT2, com 82M de parâmetros, e os autores concluem que os textos gerados ficaram distantes da produção original do autor.
+
+\begin{table}[!htbp]
+\centering
+\caption{Modelos de linguagem usados para geração e presença de modelos compactos (até 8B)}
+\label{tab:qp3}
+\footnotesize
+\zebra
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.2cm}}
+\toprule
+\textbf{Estudo} & \textbf{Abordagem} & \textbf{Modelos geradores avaliados} & \textbf{Usa SLM?} \\
+\midrule
+\citet{jemama2025} & \textit{Prompting} & Llama-3.3-70B-Instruct, Llama-4-Scout-17B-16E-Instruct, Mixtral 8x7B, Qwen 2.5 14B Instruct e Qwen 2.5 32B Instruct & Não \\
+\citet{huq2025} & \textit{Prompting} & GPT-4-Turbo (proprietário, temperatura 0,5 e semente 1) & Não \\
+\citet{dinu2025} & \textit{Prompting} & ChatGPT-4o, Claude Haiku, Gemini 1.5 Pro, Llama 3.1 70B Turbo, Qwen 2.5 72B Instruct e WizardLM2 8x22B & Não confirmado (fechados ou $\ge$ 70B) \\
+\citet{basoah2025} & \textit{Prompting} & ChatGPT (versão e porte não informados) & Não informado \\
+\citet{rezaei2025} & Ajuste fino & GPT-Neo 1.3B (EleutherAI), com FFT e com LoRA & Sim (1,3B) \\
+\citet{chen2025} & Ajuste fino & Qwen2-7B-Base ajustado (\textit{StyleRPA}). \textit{Baselines}: GPT-4o, ChatGLM3-6B, Yi-6B-Chat, Llama3-7B-Chat, ChatPLUG e CharacterGLM-6B & Sim (7B principal e \textit{baselines} 6B a 7B) \\
+\citet{xue2023} & Ajuste fino & T5PEGASUS ajustado por autor (12 camadas no codificador e no decodificador, dimensão 768). Número de parâmetros não informado & Não informado \\
+\citet{xia2025} & \mbox{Transferência} de estilo & Modelo próprio sobre o T5-BASE. ChatGLM e ChatGPT só como referência. LLM usado na extração de conteúdo não identificado & Sim (257,84M ou 0,5B) \\
+\citet{abudalfa2026} & Agente & AceGPT-v2-8B-Chat, Llama-3 8B-Instruct, Jais-Family-13B-Chat e AraT5v2-base-1024 (cerca de 220M), em \textit{zero-shot} e com LoRA. O agente usa o AceGPT ajustado & Sim (8B, e AraT5v2 com 220M como comparação). Identificador de autor com 13B \\
+\citet{corbara2024} & Treino de geradores por autor & GRU (2 camadas de 512 unidades), \textit{transformer} (2 camadas, 512 dimensões e 4 cabeças) e DistilGPT2 (82M) & Sim (DistilGPT2 com 82M) \\
+\bottomrule
+\end{tabularx}
+\fonte{Elaboração própria}
+\end{table}
+
+
+\section{QP4: Como a fidelidade ao estilo é avaliada}
+
+Não há consenso sobre como medir se um texto gerado reproduz fielmente o estilo de um autor. Cada um dos 10 estudos montou um protocolo próprio de avaliação, sintetizado na Tabela~\ref{tab:qp4}.
+
+\needspace{4\baselineskip}
+Quatro aspectos se destacam na QP4:
+
+\begin{enumerate}
+    \item \textbf{Avaliação humana externa quase ausente:} apenas 1 dos 10 estudos submeteu os textos gerados a avaliadores humanos externos. Em \citet{xia2025}, 3 falantes nativos de inglês contratados no Amazon Mechanical Turk deram notas de 1 a 5 para estilo, conteúdo e fluência em 600 textos gerados a partir de 100 amostras, apresentados de forma anônima e embaralhada. O artigo não a descreve como avaliação cega. Essa avaliação cobre só 2 das 6 tarefas e julga a aderência a um estilo-alvo de gênero ou de Shakespeare, e não a fidelidade a um autor qualquer. A concordância entre anotadores foi moderada (kappa de Fleiss de 0,38 a 0,64).
+
+    Nos outros 9 estudos, não houve avaliadores independentes julgando diretamente a fidelidade ao estilo. Em 2, quem avaliou foram os próprios usuários, com nota em escala Likert em \citet{huq2025} (média 5,5 de 7) e com comentários em entrevista em \citet{basoah2025}. Em 3, houve só análise qualitativa e não sistemática de exemplos \citep{rezaei2025, dinu2025, corbara2024}. Nos outros 4, não houve avaliação humana \citep{jemama2025, chen2025, abudalfa2026, xue2023}.
+    \item \textbf{Complementaridade entre métricas:} os estudos mais informativos combinaram mais de um olhar. \citet{rezaei2025} cruzaram classificação neural, distribuição sintática e técnicas de IA explicável (XAI) para confirmar se o modelo realmente prestava atenção na etiqueta do autor. \citet{dinu2025} só descobriram a cópia literal de parágrafos feita por Llama e Qwen porque somaram inspeção manual às métricas automáticas.
+    \item \textbf{Separação entre estilo e detectabilidade:} \citet{jemama2025} mostraram que acertar o estilo não equivale a escrever com a imprevisibilidade humana. Mesmo atingindo quase 100\% de aprovação no verificador de autoria, os textos gerados mantiveram perplexidade muito menor que a dos humanos (média de 15,2 ou 16,07 contra 29,5), permanecendo detectáveis em sua maioria.
+    \item \textbf{Medida indireta ou ausente de estilo:} 2 dos 10 estudos não medem diretamente a fidelidade ao estilo do texto gerado. \citet{corbara2024} medem apenas o desempenho de um verificador de autoria (SVM ou CNN) treinado com e sem os textos gerados. Pelo teste de McNemar, houve melhora significativa em 11 de 80 combinações e piora em 22, e os autores concluem que os textos gerados ficaram distantes da produção original do autor. \citet{abudalfa2026} usam somente métricas gerais de texto (BLEU, CHRF, COMET e BERTScore), calculadas contra o parágrafo original do autor. O classificador de autoria do agente tem acurácia de 0,922 em textos reais, mas o artigo não informa com que frequência ele reconhece o autor nos textos gerados. Os próprios autores admitem que essas métricas captam mal os traços finos de estilo.
+\end{enumerate}
+
+\begin{table}[hbp]
+\centering
+\caption{Métodos de avaliação da fidelidade estilística nos 10 estudos}
+\label{tab:qp4}
+\footnotesize
+\zebra
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.3cm}}
+\toprule
+\textbf{Estudo} & \textbf{Tipo de avaliação} & \textbf{Métricas, ferramentas e protocolos adotados} & \textbf{Avaliação humana de estilo?} \\
+\midrule
+\citet{jemama2025} & Verificador de autoria e estilometria & Verificador sem treino (TF-IDF de 3 a 5-gramas de caracteres + \textit{embeddings} all-MiniLM-L6-v2 + distância cosseno em distribuições empíricas). Perplexidade via GPT-2 para detectabilidade & Não \\
+\citet{rezaei2025} & Classificador de autoria, sintaxe, XAI e leitura qualitativa & Classificador DeBERTa V3-Large (87\% acurácia no teste real e 93\% em alta confiança), 16 traços sintáticos (CoreNLP), \textit{Attention Enrichment} e \textit{Integrated Gradients} & Só análise não sistemática de poucos exemplos \\
+\citet{chen2025} & LLM como juiz & Taxa de vitória pareada contra GPT-4o usando um modelo GPT como avaliador (estilo AlpacaEval) em 3.000 amostras de 7 tarefas e 10 personagens inéditos & Não \\
+\citet{huq2025} & Estilometria e percepção do usuário & Curva característica de Mendenhall e distância qui-quadrado de Kilgarriff (melhora média de 8,33\% com \textit{onboarding}). Autoavaliação Likert de 1 a 7 pelos 12 participantes (média 5,5) & Sim (autoavaliação dos 12 usuários) \\
+\citet{dinu2025} & Métricas de texto, estilometria e inspeção qualitativa & ROUGE, BLEU, METEOR, \textit{Diversity} e Perplexidade. 32 traços do LIWC-22 e \textit{Language Style Matching} (LSM), com testes $t$ pareados. Leitura qualitativa pelos próprios autores & Só inspeção pelos próprios autores \\
+\citet{xia2025} & Classificador de estilo e notas humanas & Classificador T5-BASE (a-Acc e r-Acc). BLEU e BERTScore para conteúdo. Notas de 1 a 5 de 3 anotadores externos & Sim (externa, só 2 de 6 tarefas) \\
+\citet{abudalfa2026} & Métricas gerais de texto & BLEU, CHRF, COMET e BERTScore contra o texto original do autor. Sem medida direta de estilo & Não (trabalho futuro) \\
+\citet{basoah2025} & Percepção do usuário (qualitativa) & Entrevista e observação de 13 participantes, com análise temática. Sem métrica numérica & Sim (dos participantes, sem nota) \\
+\citet{corbara2024} & Indireta, por verificador de autoria & F1 e K de verificadores treinados com e sem os textos gerados. Não mede a fidelidade do texto gerado & Só inspeção de alguns exemplos pelos próprios autores \\
+\citet{xue2023} & Classificador de autoria e métricas & Classificador Chinese RoBERTa para intensidade de estilo. BLEU para conteúdo e perplexidade para fluência & Não \\
+\bottomrule
+\end{tabularx}
+\fonte{Elaboração própria}
+\end{table}

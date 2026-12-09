@@ -1,0 +1,21 @@
+{
+  "arquivo": "ieee-047",
+  "rotulo_q1_principal": "outra",
+  "foco_em_estilo": "central",
+  "q1_nota": 2,
+  "q1_evidencia": "the generated poems are scored based on the style dictionary for their similarity to different styles, and the final poem with the highest similarity is then generated.",
+  "q1_pagina": 1,
+  "q2_nota": 1,
+  "q2_evidencia": "In the following, we take the poet Wang Wei as an example, and get wangwei.pkl based on the poet Wang Wei's five-word poem dataset training, and assign the words in pkl to generate a style lexicon.",
+  "q2_pagina": 4,
+  "q3_nota": 1,
+  "q3_evidencia": "In this paper, an LSTM-based network is applied to the automatic generation of ancient poems",
+  "q3_pagina": 1,
+  "q4_nota": 2,
+  "q4_evidencia": "These five poems were eventually chosen for testing as follows. Meanwhile, the Similarity Score of each poetry is shown in Fig.4. It is clear that the 4th poetry has the highest score.",
+  "q4_pagina": 4,
+  "nota_total": 6,
+  "ultima_pagina_lida": 5,
+  "modelo_id": "claude-haiku-5-5",
+  "observacao": "A nota de Q4 vem do escore de estilo sobre cinco poemas gerados, o mesmo que escolhe a saída, e os valores só estão na Figura 4. O teste com 28 avaliadores pergunta se o poema foi escrito por humano ou por máquina, embora o resumo fale em semelhança com o estilo. Não há número de textos, de poetas nem de camadas do LSTM, e o rótulo é outra porque o texto não diz que o LSTM é treinado por poeta."
+}

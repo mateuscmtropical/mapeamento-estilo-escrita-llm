@@ -1,0 +1,764 @@
+[
+ {
+  "id": "ieee-001",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Resumo estendido de apresentação; ensino de escrita, sem geração por modelo."
+ },
+ {
+  "id": "ieee-002",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Alinhamento de geração a avaliações e fidelidade do usuário; sem citar estilo."
+ },
+ {
+  "id": "ieee-003",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Geração personalizada com LLM; palavras-chave caracterizam estilos do usuário."
+ },
+ {
+  "id": "ieee-004",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Avalia LLMs imitando o estilo de autor específico; prompts few-shot."
+ },
+ {
+  "id": "ieee-005",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLM ajustado com LoRA em notícias do campus para estilo institucional consistente."
+ },
+ {
+  "id": "ieee-006",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Marca d'água em LLMs; sem foco em estilo de escrita."
+ },
+ {
+  "id": "ieee-007",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Classificação de textos jurídicos; sem geração."
+ },
+ {
+  "id": "ieee-008",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Recuperação de prompts de transferência de estilo; não reproduz estilo de pessoa."
+ },
+ {
+  "id": "ieee-009",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de moda, não de escrita."
+ },
+ {
+  "id": "ieee-010",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Recuperação texto-vídeo; estilo de escrita só como ruído."
+ },
+ {
+  "id": "ieee-011",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de fala, não de escrita."
+ },
+ {
+  "id": "ieee-012",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-013",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-014",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-015",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "LLM de aconselhamento; consistência de estilo interna, não imitação de pessoa."
+ },
+ {
+  "id": "ieee-016",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-017",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Memórias do usuário para geração personalizada; sem citar estilo de escrita."
+ },
+ {
+  "id": "ieee-018",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização de tom/estilo de apresentação por perfil inferido do usuário."
+ },
+ {
+  "id": "ieee-019",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Personalização de planejamento de viagem por memória do usuário."
+ },
+ {
+  "id": "ieee-020",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Gerador de respostas ciente do estilo linguístico do usuário."
+ },
+ {
+  "id": "ieee-021",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-022",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo/personalização de imagem ou vestuário, não de escrita."
+ },
+ {
+  "id": "ieee-023",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-024",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLMs ajustados para gerar texto no estilo de romancistas específicos."
+ },
+ {
+  "id": "ieee-025",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de fala, não de escrita."
+ },
+ {
+  "id": "ieee-026",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-027",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLMs geram dados para transferência de estilo, incluindo estilo pessoal (Shakespeare)."
+ },
+ {
+  "id": "ieee-028",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personalidade/atividades com LLM; não reproduz estilo de escrita de pessoa."
+ },
+ {
+  "id": "ieee-029",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personalidade/atividades com LLM; não reproduz estilo de escrita de pessoa."
+ },
+ {
+  "id": "ieee-030",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-031",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personalidade/atividades com LLM; não reproduz estilo de escrita de pessoa."
+ },
+ {
+  "id": "ieee-032",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-033",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Agente LLM imita estilo linguístico de personagens e pessoas reais."
+ },
+ {
+  "id": "ieee-034",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-035",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-036",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-037",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Personalidade/atividades com LLM; não reproduz estilo de escrita de pessoa."
+ },
+ {
+  "id": "ieee-038",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-039",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-040",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-041",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Modelos de imitação de autor; geração de ruído e intensidade estilística."
+ },
+ {
+  "id": "ieee-042",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-043",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-044",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-045",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-046",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-047",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Geração de poemas com estilo-alvo por dicionário de estilos."
+ },
+ {
+  "id": "ieee-048",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-049",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Manchetes personalizadas por histórico de leitura; estilo não citado."
+ },
+ {
+  "id": "ieee-050",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-051",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Análise de estilo sem geração imitativa."
+ },
+ {
+  "id": "ieee-052",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-053",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Análise de estilo sem geração imitativa."
+ },
+ {
+  "id": "ieee-054",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de moda, não de escrita."
+ },
+ {
+  "id": "ieee-055",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Análise de estilo sem geração imitativa."
+ },
+ {
+  "id": "ieee-056",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "LLM simula comentários de especialistas com perfis incluindo estilo; foco em detecção."
+ },
+ {
+  "id": "ieee-057",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo/personalização de imagem ou vestuário, não de escrita."
+ },
+ {
+  "id": "ieee-058",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-059",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-060",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-061",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de fala, não de escrita."
+ },
+ {
+  "id": "ieee-062",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-063",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo/personalização de imagem ou vestuário, não de escrita."
+ },
+ {
+  "id": "ieee-064",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-065",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-066",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-067",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-068",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-069",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-070",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-071",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo de moda, não de escrita."
+ },
+ {
+  "id": "ieee-072",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Geração de texto mantendo estilo do autor; avalia Obama e Tagore."
+ },
+ {
+  "id": "ieee-073",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-074",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Phi-2 com LoRA gera poemas com estilo de autor e emoção."
+ },
+ {
+  "id": "ieee-075",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Previsão de próxima palavra personalizada com GPT-2; estilo de texto por cluster."
+ },
+ {
+  "id": "ieee-076",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Estilo/personalização de imagem ou vestuário, não de escrita."
+ },
+ {
+  "id": "ieee-077",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-078",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-079",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Gera exemplos sintéticos imitando estilo do autor com RNN, transformer e GPT."
+ },
+ {
+  "id": "ieee-080",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção, atribuição ou análise de estilo sem geração."
+ },
+ {
+  "id": "ieee-081",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-082",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Tradução para ocultar estilo do autor; sem imitação."
+ },
+ {
+  "id": "ieee-083",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-084",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Agente gera fala com estilo linguístico de ancestrais a partir de cartas."
+ },
+ {
+  "id": "ieee-085",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "GPT-2 ajustado para emular estilo linguístico de Krishna."
+ },
+ {
+  "id": "ieee-086",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-087",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-088",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "GPT-2 e outros geram ghazals de poetas com estilos próprios."
+ },
+ {
+  "id": "ieee-089",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "ieee-090",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não trata de reproduzir estilo de escrita."
+ },
+ {
+  "id": "acm-001",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração personalizada por histórico do usuário (LaMP); sem citar estilo."
+ },
+ {
+  "id": "acm-002",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração personalizada por histórico do usuário (LaMP); sem citar estilo."
+ },
+ {
+  "id": "acm-003",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração personalizada por histórico do usuário (LaMP); sem citar estilo."
+ },
+ {
+  "id": "acm-004",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração personalizada por histórico do usuário (LaMP); sem citar estilo."
+ },
+ {
+  "id": "acm-005",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Escrita à mão ou imagem, não estilo textual."
+ },
+ {
+  "id": "acm-006",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Transferência de estilo de autor em histórias com modelo generativo."
+ },
+ {
+  "id": "acm-007",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-008",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração personalizada por histórico do usuário (LaMP); sem citar estilo."
+ },
+ {
+  "id": "acm-009",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração multimodal personalizada por comportamento do usuário; estilo não citado."
+ },
+ {
+  "id": "acm-010",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "Avalia LLMs pastichando estilo literário de autores romenos."
+ },
+ {
+  "id": "acm-012",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-013",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração personalizada por histórico do usuário (LaMP); sem citar estilo."
+ },
+ {
+  "id": "acm-014",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-015",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-016",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-017",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Texto humanizado contra detectores, sem estilo de pessoa ou grupo específico."
+ },
+ {
+  "id": "acm-018",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-019",
+  "decisao": "excluir",
+  "codigo": "E1",
+  "motivo": "Detecção/análise de estilo sem geração; 028 também work in progress."
+ },
+ {
+  "id": "acm-020",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-021",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLM expande micronotas mantendo consistência com estilo de escrita do usuário."
+ },
+ {
+  "id": "acm-022",
+  "decisao": "talvez",
+  "codigo": "T1",
+  "motivo": "Geração personalizada por histórico do usuário (LaMP); sem citar estilo."
+ },
+ {
+  "id": "acm-023",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-024",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Resumo com estilo alinhado; ambíguo se imita estilo de pessoa ou grupo."
+ },
+ {
+  "id": "acm-025",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo abstract, extended abstract ou poster."
+ },
+ {
+  "id": "acm-026",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-027",
+  "decisao": "incluir",
+  "codigo": "I",
+  "motivo": "LLMs reescrevem texto no estilo de autor-alvo em árabe."
+ },
+ {
+  "id": "acm-028",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Work in progress; pipeline estilométrico para feedback, sem imitação."
+ },
+ {
+  "id": "acm-029",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Percepção de ferramentas de escrita com IA; imitação de estilo ambígua."
+ },
+ {
+  "id": "acm-030",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Escrita à mão ou imagem, não estilo textual."
+ },
+ {
+  "id": "acm-031",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo abstract, extended abstract ou poster."
+ },
+ {
+  "id": "acm-032",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo abstract, extended abstract ou poster."
+ },
+ {
+  "id": "acm-033",
+  "decisao": "excluir",
+  "codigo": "E2",
+  "motivo": "Escrita à mão ou imagem, não estilo textual."
+ },
+ {
+  "id": "acm-034",
+  "decisao": "excluir",
+  "codigo": "E3",
+  "motivo": "Tipo abstract, extended abstract ou poster."
+ },
+ {
+  "id": "acm-035",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-036",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-037",
+  "decisao": "excluir",
+  "codigo": "E5",
+  "motivo": "Fora do tema: não reproduz estilo de escrita de pessoa ou grupo."
+ },
+ {
+  "id": "acm-038",
+  "decisao": "talvez",
+  "codigo": "T2",
+  "motivo": "Sistema multiagente preserva estilo pessoal do tradutor; detalhes insuficientes."
+ }
+]

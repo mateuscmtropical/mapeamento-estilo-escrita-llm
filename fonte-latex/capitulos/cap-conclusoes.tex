@@ -1,0 +1,17 @@
+\chapter{Conclusões}
+\label{cap:conclusoes}
+
+Este trabalho apresentou um mapeamento sistemático sobre a reprodução do estilo de escrita humano com modelos de linguagem, cobrindo publicações completas da IEEE Xplore e da ACM Digital Library a partir de 2023. De 128 registros recuperados (127 únicos), 15 estudos mostraram-se elegíveis após triagem em duas etapas e 10 foram selecionados para síntese aprofundada. Os 5 primeiros vieram de uma seleção por completude e aderência temática, e os outros 5 de uma ampliação posterior, na ordem do ranking.
+
+Os achados respondem diretamente às quatro perguntas de pesquisa:
+
+\begin{itemize}
+    \item \textbf{Abordagens (QP1):} pelo rótulo principal, os 10 estudos distribuem-se entre \textit{prompting} com textos do autor (4 estudos), ajuste fino (3 estudos, abrangendo FFT, LoRA, ajuste por instruções com CoT e perda de autoencoder com remoção de ruído), transferência de estilo (1 estudo), agente (1 estudo) e treino de geradores por autor (1 estudo), com sobreposição entre abordagens. Essa proporção decorre da seleção da Etapa 3 e não representa a distribuição das abordagens na literatura. Descrições estatísticas em \textit{zero-shot} falharam, enquanto exemplos reais do autor produziram ganhos imediatos. O \textit{zero-shot} só com o nome do autor também ficou abaixo do ajuste fino.
+    \item \textbf{Quantidade de textos (QP2):} o \textit{prompting} opera com poucos exemplos por autor (de 1 a 3 trechos curtos até 1 obra de referência), enquanto os estudos com treino usaram volumes muito maiores, como 7 livros por autor no treino, um corpus de mais de 115 mil frases de 5 autores ou dezenas de milhares de exemplos sintetizados por um LLM maior. Um estudo não informa o volume usado.
+    \item \textbf{Modelos utilizados (QP3):} 5 dos 10 estudos empregaram modelos compactos de até 8 bilhões de parâmetros como gerador principal (do DistilGPT2, com 82M, ao AceGPT-v2-8B-Chat, no limite da faixa), e todos eles treinaram ou ajustaram o modelo. Um estudo com ajuste fino não informa o porte do modelo. Os 4 estudos baseados apenas em \textit{prompting} dependeram de modelos de 14B a 72B ou de serviços proprietários.
+    \item \textbf{Avaliação da fidelidade (QP4):} predominam classificadores de autoria ou de estilo, métricas estilométricas, métricas gerais de texto e juízes baseados em LLM. Apenas 1 dos 10 estudos usou avaliadores humanos externos com textos anônimos, para um estilo de gênero e para Shakespeare. Outros 2 não medem diretamente a fidelidade ao estilo do texto gerado. A auditoria crítica revelou ainda que métricas automáticas são vulneráveis à cópia literal, a nomes de personagens, à continuidade temática e à avaliação circular.
+\end{itemize}
+
+Como trabalhos futuros, recomenda-se ampliar a cobertura da literatura com buscas na ACL Anthology e \textit{snowballing}, aprofundar a avaliação dos demais estudos elegíveis da Etapa 2 e conduzir experimentos controlados que investiguem a capacidade de modelos compactos locais (até 8B) de reproduzir estilo autoral a partir de poucos textos de referência, combinando métricas estilométricas anticópia com avaliação humana cega.
+
+O pacote de replicação está disponível em \url{https://github.com/mateuscmtropical/mapeamento-estilo-escrita-llm}. O repositório reúne protocolo, registro do processo, evidências das três etapas e fonte do artigo. Os PDFs dos estudos analisados ficaram de fora, por serem obras de terceiros. Cada estudo é identificado por DOI na lista de trabalhos.
