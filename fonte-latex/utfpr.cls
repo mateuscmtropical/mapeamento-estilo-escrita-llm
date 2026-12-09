@@ -1418,12 +1418,15 @@
 }
 
 %% Sumário
+%% \settocpreprocessor é do memoir e não existe nas versões novas do TeX Live. Sem ele, o texto "part chapter" saía na primeira página. O teste abaixo é o mesmo que o abntex2 faz.
+\ifdefined\settocpreprocessor
 \settocpreprocessor{part}{%% Título da parte no sumário em letras maíusculas
   \let\tempf@rtoc\f@rtoc\def\f@rtoc{\texorpdfstring{\MakeTextUppercase{\tempf@rtoc}}{\tempf@rtoc}}%%
 }
 \settocpreprocessor{chapter}{%% Título do capítulo no sumário em letras maíusculas
   \let\tempf@rtoc\f@rtoc\def\f@rtoc{\texorpdfstring{\MakeTextUppercase{\tempf@rtoc}}{\tempf@rtoc}}%%
 }
+\fi
 
 %% luiz : TODO - fazer só a primeira letra maiúscula e o resto minusculo automático - tentei mas perdeu a formatação, sugestão: https://tex.stackexchange.com/questions/380500/first-letter-upper-case-and-other-letters-in-lower-case
 

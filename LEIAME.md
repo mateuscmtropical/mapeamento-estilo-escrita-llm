@@ -4,6 +4,7 @@ Mateus da Silva Rego. Engenharia de Software Empírica, PPGCC-CM, UTFPR, 2026.
 
 ## Conteúdo
 
+- `Mapeamento-sistemático-sobre-a-reprodução-do-estilo-de-escrita-humano-com-modelos-de-linguagem.pdf`: o artigo.
 - `decisoes.md`: protocolo e decisões da pesquisa (perguntas, strings de busca, critérios e seleção).
 - `diario.md`: registro cronológico do processo, incluindo o uso de IA em cada etapa.
 - `evidencias/`: material para repetir ou auditar o estudo.
